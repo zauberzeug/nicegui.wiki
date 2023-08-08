@@ -1,14 +1,22 @@
 # Frequently Asked Questions
 
-## Where can I get help?
+## Community
 
-Please check this FAQ, seek inside the GitHub discussions, head over to StackOverflow or connect with other developers on our [Discord server](https://discord.gg/TEpFeAaF4f).
-Take time to formulate your question.
+### Where can I get help?
+
+Check this FAQ, seek inside the GitHub discussions, Reddit, StackOverflow or connect with other developers on our [Discord server](https://discord.gg/TEpFeAaF4f).
+Please take time to formulate your question.
 Quite a number of people will read and think about your message. Make it worth their time.
 
 If you encounter a bug or other issue with NiceGUI, the best way to report it is by opening a new issue on our [GitHub repository](https://github.com/zauberzeug/nicegui).
 
-## My English is not so good, what can I do?
+### My English is not so good, what can I do?
 
 Write your question/suggestion/info in your main language and translate it with an online tool like Google Translate, ChatGPT or similar.
 The output is often surprisingly good.
+
+## Development
+
+### How to not get the "reconnect popup" or avoid laggy interaction?
+
+NiceGUI (and the underlying FastAPI) are async frameworks. That means, no io-bound or cpu-bound tasks should be directly executed on the main thread but rather be "awaited". Otherwise they block other code from being executed. See https://fastapi.tiangolo.com/async/ for a good in-depth explanation. There are also some interesting examples like [ffmepg](https://github.com/zauberzeug/nicegui/blob/main/examples/ffmpeg_extract_images/main.py), [opencv webcam](https://github.com/zauberzeug/nicegui/blob/main/examples/opencv_webcam/main.py), [search-as-you-type](https://github.com/zauberzeug/nicegui/blob/6950a664f09889bb47fbe29ebe96690cbed89be1/examples/search_as_you_type/main.py), [progress](https://github.com/zauberzeug/nicegui/blob/main/examples/progress/main.py) and the [script executor](https://github.com/zauberzeug/nicegui/blob/main/examples/script_executor/main.py) which could be helpful.

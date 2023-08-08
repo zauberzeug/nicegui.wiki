@@ -15,8 +15,30 @@ If you encounter a bug or other issue with NiceGUI, the best way to report it is
 Write your question/suggestion/info in your main language and translate it with an online tool like Google Translate, ChatGPT or similar.
 The output is often surprisingly good.
 
-## Development
+## Coding
 
 ### How to not get the "reconnect popup" or avoid laggy interaction?
 
 NiceGUI (and the underlying FastAPI) are async frameworks. That means, no io-bound or cpu-bound tasks should be directly executed on the main thread but rather be "awaited". Otherwise they block other code from being executed. See https://fastapi.tiangolo.com/async/ for a good in-depth explanation. There are also some interesting examples like [ffmepg](https://github.com/zauberzeug/nicegui/blob/main/examples/ffmpeg_extract_images/main.py), [opencv webcam](https://github.com/zauberzeug/nicegui/blob/main/examples/opencv_webcam/main.py), [search-as-you-type](https://github.com/zauberzeug/nicegui/blob/6950a664f09889bb47fbe29ebe96690cbed89be1/examples/search_as_you_type/main.py), [progress](https://github.com/zauberzeug/nicegui/blob/main/examples/progress/main.py) and the [script executor](https://github.com/zauberzeug/nicegui/blob/main/examples/script_executor/main.py) which could be helpful.
+
+### Why have all my elements the same value?
+
+You are probably experiencing Python's "late binding".
+
+Try
+
+```py
+for i in [1, 2, 3]:
+    ui.button(i, on_click=lambda: ui.label(i))
+```
+
+vs.
+
+```py
+for i in [1, 2, 3]:
+    ui.button(i, on_click=lambda i=i: ui.label(i))
+```
+
+The `i=i` captures the `i` within the lambda statement. 
+When the lambda is eventually evaluated, it would use the current value of `i` (which is now 3). 
+But with `i=i` the label is created using a local copy.

@@ -4,7 +4,7 @@ This is our location to host additional content which does not (yet) fit onto ht
 
 ## Content
 
-- FAQs
+- [FAQs](https://github.com/zauberzeug/nicegui/wiki/FAQs)
 - Tutorials
 - Community Projects
 - Design Decisions

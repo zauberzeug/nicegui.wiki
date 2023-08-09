@@ -79,3 +79,41 @@ search_field = ui.input(on_change=search) \
     .props('autofocus outlined rounded item-aligned input-class="ml-3"') \
     .classes('w-96 self-center mt-24 transition-all')
 ```
+
+If we have the first search results the search bar should move to the top.
+So we add
+
+```py
+search_field.classes('mt-2', remove='mt-24')
+```
+
+Above the clearing of the results.
+
+## 2. Cancel Previous Queries for Faster Typing
+
+When a user types quickly, we don't want to wait for each character's search query to finish. We can improve responsiveness by canceling the previous query if a new character is typed.
+
+First, we'll introduce a global variable `running_query` to keep track of the current search task.
+
+```py
+api = httpx.AsyncClient()
+running_query: Optional[asyncio.Task] = None
+```
+
+In our search function we can check this variable, cancel a previous task and assign the new one:
+
+```py
+async def search(e: events.ValueChangeEventArguments) -> None:
+    '''Search for cocktails as you type.'''
+    global running_query
+    if running_query:
+        running_query.cancel()  # cancel the previous query; happens when you type fast
+    search_field.classes('mt-2', remove='mt-24')  # move the search field up
+    results.clear()
+    # store the http coroutine in a task so we can cancel it later if needed
+    running_query = asyncio.create_task(api.get(f'https://www.thecocktaildb.com/api/json/v1/1/search.php?s={e.value}'))
+    response = await running_query
+```
+
+Note that we need to tell Python that the `running_query` is a global variable.
+Otherwise the assignment would not work.

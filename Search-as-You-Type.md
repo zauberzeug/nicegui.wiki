@@ -1,7 +1,6 @@
-# Step-by-Step Tutorial: Building a "Search as You Type" Cocktail Lookup with NiceGUI
-
 ## Introduction
-In this tutorial, we'll learn how to create a "search as you type" website using NiceGUI. 
+
+In this a step-by-step tutorial, we'll learn how to create a "search as you type" cocktail lookup using NiceGUI. 
 The website will allow users to type in the name of a cocktail, and as they type, it will display matching cocktails with their images.
 The full example can be [fetched from the repository](https://github.com/zauberzeug/nicegui/blob/main/examples/search_as_you_type/main.py).
 

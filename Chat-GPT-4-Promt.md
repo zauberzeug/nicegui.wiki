@@ -48,7 +48,7 @@ Foundation:
 generic Vue to Python bridge
 dynamic GUI through Quasar
 content is served with FastAPI
-Python 3.7 and greater
+Python 3.8+
 
 # Technical Details
 NiceGUI only uses one uvicorn worker (to not have to implement/support tricky synchronization).

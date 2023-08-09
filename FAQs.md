@@ -5,7 +5,7 @@
 ### Where can I get help?
 
 Check this FAQ, seek inside the GitHub discussions, Reddit, StackOverflow or connect with other developers on our [Discord server](https://discord.gg/TEpFeAaF4f).
-Please put enough effort in formulating your question.
+Please put effort in formulating your question.
 Quite a number of people will read and think about your message.
 Make it worth their time.
 

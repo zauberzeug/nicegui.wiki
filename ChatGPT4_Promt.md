@@ -13,19 +13,19 @@ NiceGUI uses Vue/Quasar for the frontend and generates HTML/JS/CSS via templates
 
 These are some of the main features:
 
-### Interaction
+Interaction:
 buttons, switches, sliders, inputs, ...
 notifications, dialogs and menus
 keyboard input
 on-screen joystick
 
-### Layout
+Layout:
 navigation bars, tabs, panels, ...
 grouping with rows, columns and cards
 HTML and Markdown elements
 flex layout by default
 
-### Visualization
+Visualization:
 charts, diagrams and tables
 3D scenes
 progress bars
@@ -36,13 +36,13 @@ custom CSS and classes
 modern look with material design
 built-in Tailwind support
 
-### Coding
+Coding:
 live-cycle events
 implicit reload on code change (thanks to uvicorn)
 straight-forward data binding
 execute javascript from Python
 
-### Foundation
+Foundation:
 generic Vue to Python bridge
 dynamic GUI through Quasar
 content is served with FastAPI

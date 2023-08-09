@@ -1,6 +1,6 @@
 # Welcome
 
-This is our location to host additional content which can easily edited by the community.
+This is our location to host additional content which can be easily edited by the community.
 Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of live examples at https://nicegui.io.
 
 # Community Projects

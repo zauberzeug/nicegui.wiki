@@ -80,16 +80,26 @@ search_field = ui.input(on_change=search) \
     .classes('w-96 self-center mt-24 transition-all')
 ```
 
-If we have the first search results the search bar should move to the top.
-So we add
+After the search results are displayed, we want to move the search field up to make space for more results. 
+We'll adjust the search field's position based on the results.
 
 ```py
 search_field.classes('mt-2', remove='mt-24')
 ```
 
-Above the clearing of the results.
+Insert this line above the clearing of the results.
 
-## 2. Cancel Previous Queries for Faster Typing
+## 2.  Handle Empty Responses
+
+Sometimes the search might not yield any results, or there might be an issue with the response. 
+To ensure our application doesn't break, we'll simply exit the search function in these cases before adding the content in `with results`.
+
+```py
+if response.text == '':
+    return
+```
+
+## 3. Cancel Previous Queries for Faster Typing
 
 When a user types quickly, we don't want to wait for each character's search query to finish. We can improve responsiveness by canceling the previous query if a new character is typed.
 
@@ -113,7 +123,14 @@ async def search(e: events.ValueChangeEventArguments) -> None:
     # store the http coroutine in a task so we can cancel it later if needed
     running_query = asyncio.create_task(api.get(f'https://www.thecocktaildb.com/api/json/v1/1/search.php?s={e.value}'))
     response = await running_query
+    if response.text == '':
+        return
 ```
 
 Note that we need to tell Python that the `running_query` is a global variable.
 Otherwise the assignment would not work.
+
+# Conclusion
+
+With these steps, you've successfully created a "search as you type" cocktail lookup using NiceGUI.
+You can now use this approach to create other real-time search applications or even extend this one by adding more features like detailed cocktail recipes, ingredients, and more.

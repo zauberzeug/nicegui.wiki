@@ -17,7 +17,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 
 ## Wiki
 
-- [Search as you type](Search_as_You_Type)
+- [Search as You Type](Search-as-You-Type): Build the cocktail recipes example. 
 
 # ChatGPT
 

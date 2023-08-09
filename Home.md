@@ -25,4 +25,4 @@ As discussed in [#1371](/zauberzeug/nicegui/discussions/1371) NiceGUI is not (ye
 This is unfortunate because it often starts hallucinating instead of admitting it's ignorance.
 While it would be great to have a ChatGPT Plugin which provides NiceGUI knowledge through a database, we can simply use a prompt text which can be copy and pasted into ChatGPT so it knows about the basic concepts.
 
-[Promt for ChatGPT 4.0](Chat-GPT-4-Promt)
+[Prompt for ChatGPT 4.0](Chat-GPT-4-Prompt)

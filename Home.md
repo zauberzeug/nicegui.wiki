@@ -2,9 +2,9 @@
 
 This is our location to host additional content which does not (yet) fit onto https://nicegui.io or needs more structure then a `.md` file.
 
-## Content
+# Content
 
-- [FAQs](https://github.com/zauberzeug/nicegui/wiki/FAQs)
+- [FAQs](wiki/FAQs)
 - Tutorials
 - Community Projects
 - Design Decisions

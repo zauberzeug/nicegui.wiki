@@ -41,3 +41,10 @@ for i in [1, 2, 3]:
 The `i=i` captures the `i` within the lambda statement. 
 When the lambda is eventually evaluated, it would use the current value of `i` (which is now 3). 
 But with `i=i` the label is created using a local copy.
+
+## Why is my color not working and instead showing white?
+
+The problem could be that for example "green-400" is a Tailwind color and not from the Quasar color palette.
+The details, why the Tailwind color works in light mode, are a bit more complicated.
+But Quasar basically assumes the color should be `#fff`.
+As the QToggle documentation states, the "color" prop needs to be a name from the [Quasar Color Palette](https://quasar.dev/style/color-palette).

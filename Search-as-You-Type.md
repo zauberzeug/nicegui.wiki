@@ -1,16 +1,17 @@
-## Introduction
+# Introduction
 
 In this a step-by-step tutorial, we'll learn how to create a "search as you type" cocktail lookup using NiceGUI. 
 The website will allow users to type in the name of a cocktail, and as they type, it will display matching cocktails with their images.
 The full example can be [fetched from the repository](https://github.com/zauberzeug/nicegui/blob/main/examples/search_as_you_type/main.py).
 
-## Prerequisites
+# Prerequisites
+
 - Have Python 3.8 or greater installed.
 - Install NiceGUI with `pip install nicegui`.
 
-## Steps
+# First Version
 
-### 1. Import Necessary Libraries
+## 1. Import Necessary Libraries
 
 Create a file `main.py` in an empty directory and import the necessary modules:
 
@@ -21,7 +22,7 @@ import httpx
 from nicegui import events, ui
 ```
 
-### 2. Setup the API Client
+## 2. Setup the API Client
 
 We'll be using httpx to make asynchronous HTTP requests to the cocktail database.
 Read more about why async is crucial in our [FAQ](https://github.com/zauberzeug/nicegui/wiki/FAQs#how-to-not-get-the-reconnect-popup-or-avoid-laggy-interaction).
@@ -30,7 +31,7 @@ Read more about why async is crucial in our [FAQ](https://github.com/zauberzeug/
 api = httpx.AsyncClient()
 ```
 
-### 3. Basic Search Function
+## 3. Basic Search Function
 
 Let's first create a simple version of the search function, without handling edge cases or optimizing the user experience.
 
@@ -45,7 +46,7 @@ async def search(e: events.ValueChangeEventArguments) -> None:
                 ui.label(drink['strDrink']).classes('absolute-bottom text-subtitle2 text-center')
 ```
 
-### 4. Create the User Interface
+## 4. Create the User Interface
 
 The user interface is quite simple: a search field and a horizontal row which automatically breaks if there are too many results.
 
@@ -54,8 +55,25 @@ search_field = ui.input(on_change=search).props('outlined rounded').classes('w-9
 results = ui.row()
 ```
 
+With the `.props` builder function you can add html attributes which are in this case interpreted by Quasar to alter the appearance of the input element.
+The `.classes` builder function can add css classes.
+Because NiceGUI comes with TailwindCSS, the `w-96` can be used to define the width.
 Note that the `results` row is cleared in the search function before adding new content.
 
-### 5. Launch first version
+## 5. Launch first version
 
 By adding `ui.run()` at the end of the file, and run `pyhton3 main.py`
+
+## Nice Version
+
+While the first version works as expected, we can do better by styling and handling corner cases.
+
+## 1. Position the Search Bar
+
+By 
+
+```py
+search_field = ui.input(on_change=search) \
+    .props('autofocus outlined rounded item-aligned input-class="ml-3"') \
+    .classes('w-96 self-center mt-24 transition-all')
+```

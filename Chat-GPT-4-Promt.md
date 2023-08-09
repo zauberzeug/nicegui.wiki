@@ -31,7 +31,8 @@ charts, diagrams and tables
 3D scenes
 progress bars
 built-in timer for data refresh
-### Styling
+
+Styling:
 customizable color themes
 custom CSS and classes
 modern look with material design

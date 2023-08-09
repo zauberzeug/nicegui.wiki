@@ -12,6 +12,8 @@ The full example can be [fetched from the repository](https://github.com/zauberz
 
 ### 1. Import Necessary Libraries
 
+Create a file `main.py` in an empty directory and import the necessary modules:
+
 ```python
 import asyncio
 from typing import Optional
@@ -20,6 +22,7 @@ from nicegui import events, ui
 ```
 
 ### 2. Setup the API Client
+
 We'll be using httpx to make asynchronous HTTP requests to the cocktail database.
 Read more about why async is crucial in our [FAQ](https://github.com/zauberzeug/nicegui/wiki/FAQs#how-to-not-get-the-reconnect-popup-or-avoid-laggy-interaction).
 
@@ -28,6 +31,7 @@ api = httpx.AsyncClient()
 ```
 
 ### 3. Basic Search Function
+
 Let's first create a simple version of the search function, without handling edge cases or optimizing the user experience.
 
 ```python
@@ -46,9 +50,12 @@ async def search(e: events.ValueChangeEventArguments) -> None:
 The user interface is quite simple: a search field and a horizontal row which automatically breaks if there are too many results.
 
 ```py
-search_field = ui.input(on_change=search).props('outlined rounded).classes('w-96')
+search_field = ui.input(on_change=search).props('outlined rounded').classes('w-96')
 results = ui.row()
 ```
 
 Note that the `results` row is cleared in the search function before adding new content.
 
+### 5. Launch first version
+
+By adding `ui.run()` at the end of the file, and run `pyhton3 main.py`

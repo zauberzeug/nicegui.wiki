@@ -58,3 +58,9 @@ The problem could be that for example "green-400" is a Tailwind color and not fr
 The details, why the Tailwind color works in light mode, are a bit more complicated.
 But Quasar basically assumes the color should be `#fff`.
 As the QToggle documentation states, the "color" prop needs to be a name from the [Quasar Color Palette](https://quasar.dev/style/color-palette).
+
+## Why does my `ui.row` not fit even if children widths add up to 100%?
+
+NiceGUI has a default gap applied so the childrens + gaps are  more than 100%.
+Therefore the flex layout automatically wraps the second box onto the next "line".
+You can fix it by either set the `no-wrap` or `gap-0` classes.

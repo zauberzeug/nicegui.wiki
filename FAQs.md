@@ -42,6 +42,16 @@ The `i=i` captures the `i` within the lambda statement.
 When the lambda is eventually evaluated, it would use the current value of `i` (which is now 3). 
 But with `i=i` the label is created using a local copy.
 
+
+# Styling
+
+## Should I use Quasar or Tailwind for styling?
+
+You can use both but need to look out for subtile incompatibilities. 
+For example when [defining breakpoints](/zauberzeug/nicegui/discussions/1333)).
+NiceGUI uses Vue3 with Quasar as a web framework because it has tons of greatly customizable UI elements and a huge community.
+On top of that, we decided early on that Tailwind adds quite a lot of nice styling features which would be a bit more difficult to archive with Quasar alone.
+
 ## Why is my color not working and instead showing white?
 
 The problem could be that for example "green-400" is a Tailwind color and not from the Quasar color palette.

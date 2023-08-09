@@ -5,8 +5,9 @@
 ### Where can I get help?
 
 Check this FAQ, seek inside the GitHub discussions, Reddit, StackOverflow or connect with other developers on our [Discord server](https://discord.gg/TEpFeAaF4f).
-Please take time to formulate your question.
-Quite a number of people will read and think about your message. Make it worth their time.
+Please put enough effort in formulating your question.
+Quite a number of people will read and think about your message.
+Make it worth their time.
 
 If you encounter a bug or other issue with NiceGUI, the best way to report it is by opening a new issue on our [GitHub repository](https://github.com/zauberzeug/nicegui).
 

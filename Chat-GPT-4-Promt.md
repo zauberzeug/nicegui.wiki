@@ -14,7 +14,7 @@ NiceGUI uses Vue/Quasar for the frontend and generates HTML/JS/CSS via templates
 
 # Main Features
 
-Interaction:
+**Interaction:**
 buttons, switches, sliders, inputs, ...
 notifications, dialogs and menus
 keyboard input

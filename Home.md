@@ -6,7 +6,14 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 # Community Projects
 
 - [CatDesign](https://github.com/ofenbach/CatDesign): a comprehensive design system offering a set of pre-styled components and features that are readily usable
-- [LangChain UI](https://github.com/wptmdoorn/simple_nicegui_langchain_ui): Adaptation of the [chat example](https://github.com/zauberzeug/nicegui/blob/main/examples/chat_app/main.py) to work with an AI large language model.
+- [LangChain UI](https://github.com/wptmdoorn/simple_nicegui_langchain_ui): Adaptation of the [chat example](https://github.com/zauberzeug/nicegui/blob/main/examples/chat_app/main.py) to work with an AI large language model
+- [Pinger](https://github.com/dyipon/pinger): simple network utility
+- [Hush](https://github.com/natankeddem/hush): a Docker based fan controller
+- [RoutineButler](https://youtu.be/bQzgBweQZKI): administer user-set routines and leverages the lockbox to motivate the user to complete them with a kiosk mode on Raspberry Pi
+- [Nanoleaf Control](https://github.com/RobinSchfr/Lightning-control-for-Nanoleaf): control Nanoleaf lights and create effects in a more convenient way
+- [Azure Deployment](https://github.com/Joey40/NiceGuiTest): example that shows one method of deploying a NiceGUI container in Azure Container Apps (ACA) using GitHub Actions
+- [Speakscribe](https://github.com/chapig/speakscribe): a web app that lets you transcribe audio using OpenAI and chat with a bot
+- [RoSys](https://rosys.io/): an easy-to-use robot system with a similar purpose as ROS/ROS2 from the NiceGUI maintainers
 
 # Tutorials
 
@@ -18,6 +25,10 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 ## Wiki
 
 - [Search as You Type](Search-as-You-Type): Build the cocktail recipes example. 
+
+## Postings
+
+- [How I Took My Python Apps to The Next Level With GUI Framework For Machine Learning & Data Science](https://medium.com/mlearning-ai/how-i-took-my-python-apps-to-the-next-level-with-gui-framework-for-machine-learning-and-data-1333508a330f)
 
 # ChatGPT
 

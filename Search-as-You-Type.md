@@ -60,17 +60,19 @@ The `.classes` builder function can add css classes.
 Because NiceGUI comes with TailwindCSS, the `w-96` can be used to define the width.
 Note that the `results` row is cleared in the search function before adding new content.
 
-## 5. Launch first version
+## 5. Launch
 
 By adding `ui.run()` at the end of the file, and run `pyhton3 main.py`
 
-## Nice Version
+# Improve Usability and Look
 
 While the first version works as expected, we can do better by styling and handling corner cases.
 
 ## 1. Position the Search Bar
 
-By 
+By adding the `autofocus` prop the input field is ready for typing after page load.
+`item-aligned input-class="ml-3"` adjusts the position of the entry field in relation to the border.
+The tailwind classes `self-center mt-24` are used to position the search bar on the page and `transition-all` animates the changes of css events.
 
 ```py
 search_field = ui.input(on_change=search) \

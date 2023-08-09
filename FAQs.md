@@ -48,7 +48,7 @@ But with `i=i` the label is created using a local copy.
 ## Should I use Quasar or Tailwind for styling?
 
 You can use both but need to look out for subtile incompatibilities. 
-For example when [defining breakpoints](/zauberzeug/nicegui/discussions/1333)).
+For example when [defining breakpoints](/zauberzeug/nicegui/discussions/1333).
 NiceGUI uses Vue3 with Quasar as a web framework because it has tons of greatly customizable UI elements and a huge community.
 On top of that, we decided early on that Tailwind adds quite a lot of nice styling features which would be a bit more difficult to archive with Quasar alone.
 

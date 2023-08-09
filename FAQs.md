@@ -65,3 +65,14 @@ NiceGUI has a default gap applied so the children's size plus gaps are  more tha
 Therefore the flex layout automatically wraps elements onto the next "line".
 You can fix it by either set the `no-wrap` or `gap-0` classes.
 See [this question on StackOverflow](https://stackoverflow.com/questions/76856637/problem-with-percentage-width-and-flex-layout-in-nicegui-and-tailwindcss) and [this discussion](https://github.com/zauberzeug/nicegui/discussions/1378) for more information.
+
+# Storage
+
+## Where is the data stored?
+
+`app.storage.user` and `app.storage.general` are saved in json files in the `.nicegui` folder of your current working dir. 
+That means, if you deploy the app to a cloud server, the data will be stored there.
+NiceGUI does not provide a central data server.
+
+`app.storage.browser` is simply a session cookie which can also hold small amounts of key/value data. 
+This data is only stored in the browser cookie and available in memory to the Python code. The browser data expires after 30 days after not accessing.

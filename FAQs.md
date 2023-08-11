@@ -18,6 +18,10 @@ The output is often surprisingly good.
 
 ## How to not get the "reconnect popup" or avoid laggy interaction?
 
+See the question about long running functions below.
+
+## Why is my long running function blocking UI updates?
+
 NiceGUI (and the underlying FastAPI) are async frameworks. That means, no io-bound or cpu-bound tasks should be directly executed on the main thread but rather be "awaited". Otherwise they block execution on the main loop. See https://fastapi.tiangolo.com/async/ for a good in-depth explanation. There are also some interesting examples like [ffmepg](https://github.com/zauberzeug/nicegui/blob/main/examples/ffmpeg_extract_images/main.py), [opencv webcam](https://github.com/zauberzeug/nicegui/blob/main/examples/opencv_webcam/main.py), [search-as-you-type](https://github.com/zauberzeug/nicegui/blob/6950a664f09889bb47fbe29ebe96690cbed89be1/examples/search_as_you_type/main.py), [progress](https://github.com/zauberzeug/nicegui/blob/main/examples/progress/main.py) and the [script executor](https://github.com/zauberzeug/nicegui/blob/main/examples/script_executor/main.py) which could be helpful.
 
 ## Why have all my elements the same value?
@@ -51,6 +55,7 @@ You can use both but need to look out for subtile incompatibilities.
 For example when [defining breakpoints](/zauberzeug/nicegui/discussions/1333).
 NiceGUI uses Vue3 with Quasar as a web framework because it has tons of greatly customizable UI elements and a huge community.
 On top of that, we decided early on that Tailwind adds quite a lot of nice styling features which would be a bit more difficult to achieve with Quasar alone.
+
 
 ## Why is my color not working and instead showing white?
 

@@ -14,7 +14,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Azure Deployment](https://github.com/Joey40/NiceGuiTest): example that shows one method of deploying a NiceGUI container in Azure Container Apps (ACA) using GitHub Actions
 - [Speakscribe](https://github.com/chapig/speakscribe): a web app that lets you transcribe audio using OpenAI and chat with a bot
 - [RoSys](https://rosys.io/): an easy-to-use robot system with a similar purpose as ROS/ROS2 from the NiceGUI maintainers
-- [gpt-nicegui](https://github.com/mggger/gpt-nicegui): uses GPT LLM from openAI in combination with a vector database about NiceGUI to answer NiceGUI questions and write code
+- [GPT-NiceGUI](https://github.com/mggger/gpt-nicegui): uses GPT LLM from openAI in combination with a vector database about NiceGUI to answer NiceGUI questions and write code
 
 # Tutorials
 

@@ -46,6 +46,39 @@ The `i=i` captures the `i` within the lambda statement.
 When the lambda is eventually evaluated, it would use the current value of `i` (which is now 3). 
 But with `i=i` the label is created using a local copy.
 
+## Why is my code executed twice?
+
+You are probably using `reload=True` which runs the main code once and then spawnes a subprocess which is killed and relaunched on file change. To avoid evaluation of your code in the first "init" you have several options:
+
+- Use `ui.run(reload=False)`. Of course, you loose the handy auto-reload feature. But for production this might be the way to go.
+
+- Use some kind of main guard:
+    ```py
+    if __name__ == '__mp_main__':
+        print("Some message")
+        ui.label("test")
+    ui.run()
+    ```
+    This avoids evaluating the code in the `"__main__"` process and restricts it to the child process `"__mp_main__"`.
+
+- Use a page decorator:
+    ```py
+    @ui.page('/')
+    def main():
+        print("Some message")
+        ui.label("test")
+    ```
+    This evaluates the UI only when accessed. But if you have an expensive initialization to do once when starting the script, this might not be the way to go. Page decorators also change the visibility, since it generates a new page per client, so the state is not shared anymore.
+
+- Move expensive initialization into a startup callback:
+    ```py
+    def startup():
+        print("Some message")
+    
+    app.on_startup(startup) 
+    ui.label("test")
+    ```
+    This way `startup` is only evaluated once in the child process, since the app doesn't _start_ in the main process (unless `reload=False`).
 
 # Styling
 

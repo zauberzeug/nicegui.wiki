@@ -88,10 +88,10 @@ You are probably using `reload=True` which runs the main code once and then spaw
 
 In NiceGUI elements are placed wherever they are created.
 That allows you to quickly create and comprehend [nested layout structures](https://github.com/zauberzeug/nicegui/discussions/247).
-If you create new elements inside an event, NiceGUI will place them in the parent container the element which fired them.
+If you create new elements inside an event handler, NiceGUI will place them in the parent container of the element which fired the event.
 
-To pick a place in the UI somewhere else, you can enter its context explicitly. 
-For example if you have a button outside of a custom element to alter its state:
+To pick some other place in the UI, you can enter its context explicitly.
+For example, if you have a button outside of a custom element to alter its state:
 
 ```py
 class LabeledCard(ui.card):
@@ -99,7 +99,7 @@ class LabeledCard(ui.card):
     def __init__(self) -> None:
         super().__init__()
         with self:
-            ui.label('This is the Card')
+            ui.label('This is the LabeledCard')
 
     def add_label(self) -> None:
         with self:  # Make sure to use the context of the card

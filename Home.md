@@ -35,8 +35,8 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 
 As discussed in [#1371](/zauberzeug/nicegui/discussions/1371) NiceGUI is not (yet) known by ChatGPT.
 This is unfortunate because it often starts hallucinating instead of admitting it's ignorance.
-While it would be great to have a ChatGPT Plugin which provides NiceGUI knowledge through a database, we can simply use [this promt text](Chat-GPT-4-Prompt) which can be copy and pasted into ChatGPT at the start of a conversation.
-This will provide ChatGPT with the proper knowledge to know the the basic concepts of NiceGUI.
+While it would be great to have a ChatGPT plugin which provides NiceGUI knowledge through a database, we can simply use [this prompt text](Chat-GPT-4-Prompt) which can be copy-and-pasted into ChatGPT at the start of a conversation.
+This will provide ChatGPT with the basic concepts of NiceGUI.
 
 You can also use the text as part of your [custom instructions](https://openai.com/blog/custom-instructions-for-chatgpt).
-Unfortunately this feature is only available for Pro users and not in UK or EU.
+Unfortunately this feature is only available for Pro users and not yet in UK or EU.

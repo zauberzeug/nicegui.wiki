@@ -84,7 +84,7 @@ You are probably using `reload=True` which runs the main code once and then spaw
     ```
     This way `startup` is only evaluated once in the child process, since the app doesn't _start_ in the main process (unless `reload=False`).
 
-# How to make new elements appear at the right position?
+## How to make new elements appear at the right position?
 
 In NiceGUI elements are placed wherever they are created.
 That allows you to quickly create and comprehend [nested layout structures](https://github.com/zauberzeug/nicegui/discussions/247).

@@ -80,6 +80,31 @@ You are probably using `reload=True` which runs the main code once and then spaw
     ```
     This way `startup` is only evaluated once in the child process, since the app doesn't _start_ in the main process (unless `reload=False`).
 
+# How to make new elements appear at the right position?
+
+In NiceGUI elements are placed wherever they are created.
+That allows you to quickly create and comprehend [nested layout structures](https://github.com/zauberzeug/nicegui/discussions/247).
+If you create new elements inside an event, NiceGUI will place them in the parent container the element which fired them.
+
+To pick a place in the UI somewhere else, you can enter its context explicitly. 
+For example if you have a button outside of a custom element to alter its state:
+
+```py
+class LabeledCard(ui.card):
+
+    def __init__(self) -> None:
+        super().__init__()
+        with self:
+            ui.label('This is the Card')
+
+    def add_label(self) -> None:
+        with self:  # Make sure to use the context of the card
+            ui.label('This is a label')
+
+card = LabeledCard()
+ui.button('Add label to card', on_click=card.add_label)
+```
+
 # Styling
 
 ## Should I use Quasar or Tailwind for styling?

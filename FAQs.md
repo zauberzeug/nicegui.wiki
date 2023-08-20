@@ -5,13 +5,13 @@
 Check this FAQ, seek inside the [GitHub discussions](https://github.com/zauberzeug/nicegui/discussions), [Reddit](https://www.reddit.com/r/nicegui/), [StackOverflow](https://stackoverflow.com/questions/tagged/nicegui) or connect with other developers on our [Discord server](https://discord.gg/TEpFeAaF4f).
 Because NiceGUI is build on [FastAPI](https://fastapi.tiangolo.com/) in the backend and [Vue3](https://vuejs.org/) + [Quasar](https://quasar.dev/) in the frontend, you can also solve a lot of problems/questions by looking into their documentation.
 
-**When starting new questions or discussions:**
-
-Please put effort in formulating your question.
+**When starting new questions or discussions,**
+please put effort in formulating your post.
 Quite a number of people will read and think about your message.
 Make it worth their time.
 
-If you encounter a bug or other issue with NiceGUI, the best way to report it is by opening a new issue on our [GitHub repository](https://github.com/zauberzeug/nicegui).
+**If you encounter a bug or other issue with NiceGUI,** 
+the best way to report it is by opening a new issue on our [GitHub repository](https://github.com/zauberzeug/nicegui).
 
 ## My English is not so good, what can I do?
 

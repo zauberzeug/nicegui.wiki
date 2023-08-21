@@ -15,6 +15,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Speakscribe](https://github.com/chapig/speakscribe): a web app that lets you transcribe audio using OpenAI and chat with a bot
 - [RoSys](https://rosys.io/): an easy-to-use robot system with a similar purpose as ROS/ROS2 from the NiceGUI maintainers
 - [GPT-NiceGUI](https://github.com/mggger/gpt-nicegui): uses GPT LLM from openAI in combination with a knowledge database to answer NiceGUI questions and write code
+- [Zauberzeug Website](https://zauberzeug.com): the robotics and software company which maintains NiceGUI also use it to run their website
 
 # Tutorials
 

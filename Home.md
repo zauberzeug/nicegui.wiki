@@ -40,4 +40,4 @@ While it would be great to have a ChatGPT plugin which provides NiceGUI knowledg
 This will provide ChatGPT with the basic concepts of NiceGUI.
 
 You can also use the text as part of your [custom instructions](https://openai.com/blog/custom-instructions-for-chatgpt).
-Unfortunately this feature is only available for Pro users and not yet in UK or EU.
+Unfortunately this feature is only available for Pro users.

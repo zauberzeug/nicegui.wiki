@@ -1,6 +1,6 @@
 There is a new open-source Python library called NiceGUI. With NiceGUI you can write graphical user interfaces which run in the browser. It has a very gentle learning curve while still offering the option for advanced customizations. NiceGUI follows a backend-first philosophy: it handles all the web development details for you. You can focus on writing Python code. This makes it ideal for a wide range of projects including short scripts, dashboards, robotics projects, IoT solutions, smart home automation, and machine learning. Here is a short fully functional code example main.py:
 
-```
+```py
 from nicegui import ui
 ui.button('Click me', on_click=lambda: ui.notify(‘clicked’))
 ui.run()

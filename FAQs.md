@@ -109,6 +109,10 @@ card = LabeledCard()
 ui.button('Add label to card', on_click=card.add_label)
 ```
 
+## What is the difference between `ui.refreshable` and `.bind`?
+
+Binding is for automatically updating *individual* UI elements when certain values change. This won't add or remove element, but simply update them with new attributes. The `refreshable` decorator wraps a function that will replace a whole container when `refresh` is called. This might be more convenient to implement and allows for more complex dependencies (e.g. setting certain style or classes depending on some model state). But you have to be aware of the fact that a whole container element is replaced, which causes more network traffic. And client state, like the cursor position in an input element or the state of a dropdown menu, might get lost.
+
 # Styling
 
 ## Should I use Quasar or Tailwind for styling?

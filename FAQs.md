@@ -115,7 +115,7 @@ Binding is for automatically updating *individual* UI elements when certain valu
 
 ## How to get the path of an uploaded file?
 
-It cannot be achieved with the [`ui.upload`](https://nicegui.io/documentation/upload) element because it uses the internal file picker dialog of the browser. For security reasons the browser does not provide the full path of the selected files. See #283 and #269 for details.
+It cannot be achieved with the [`ui.upload`](https://nicegui.io/documentation/upload) element because it uses the internal file picker dialog of the browser. For security reasons the browser does not provide the full path of the selected files. See [#283](https://github.com/zauberzeug/nicegui/discussions/283) and [#269](https://github.com/zauberzeug/nicegui/discussions/269) for more details.
 
 But we have build an example to show [a custom local file browser](https://github.com/zauberzeug/nicegui/tree/main/examples/local_file_picker) which acts on the filesystem of the running app (e.g. picking files from the server, not the user machine running the browser).
 If you are in [native mode](https://nicegui.io/documentation#native_mode) you can also use the system file picker which provides the paths:

@@ -113,6 +113,24 @@ ui.button('Add label to card', on_click=card.add_label)
 
 Binding is for automatically updating *individual* UI elements when certain values change. This won't add or remove element, but simply update them with new attributes. The `refreshable` decorator wraps a function that will replace a whole container when `refresh` is called. This might be more convenient to implement and allows for more complex dependencies (e.g. setting certain style or classes depending on some model state). But you have to be aware of the fact that a whole container element is replaced, which causes more network traffic. And client state, like the cursor position in an input element or the state of a dropdown menu, might get lost.
 
+## How to get the path of an uploaded file?
+
+It can not be archived with the [`ui.upload`](https://nicegui.io/documentation/upload) element because it uses the internal file picker dialog of the browser. For security reasons that does not provide the full path of the selected files. See #283 #269 details. But we have build an example to show [a custom  local file browser](https://github.com/zauberzeug/nicegui/tree/main/examples/local_file_picker) which acts on the filesystem of the running app (eg. picking files from the server, not the user controlling the browser).
+If you are in [native mode](https://nicegui.io/documentation#native_mode) you can also use the system file picker which provides the full paths:
+
+```py
+from nicegui import app, ui
+
+async def choose_file():
+    files = await app.native.main_window.create_file_dialog(allow_multiple=True)
+    for file in files:
+        ui.notify(file)
+
+ui.button('choose file', on_click=choose_file)
+
+ui.run(native=True)
+```
+
 # Styling
 
 ## Should I use Quasar or Tailwind for styling?
@@ -121,7 +139,6 @@ You can use both but need to look out for subtile incompatibilities.
 For example when [defining breakpoints](/zauberzeug/nicegui/discussions/1333).
 NiceGUI uses Vue3 with Quasar as a web framework because it has tons of greatly customizable UI elements and a huge community.
 On top of that, we decided early on that Tailwind adds quite a lot of nice styling features which would be a bit more difficult to achieve with Quasar alone.
-
 
 ## Why is my color not working and instead showing white?
 

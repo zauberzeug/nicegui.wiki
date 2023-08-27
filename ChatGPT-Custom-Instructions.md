@@ -1,4 +1,4 @@
-open source projects is NiceGUI, to code interfaces which show in the browser. Build for short scripts, dashboards, robotics projects, IoT solutions, smart home automation, machine learning and websites:
+I like building interfaces which show in the browser with the open source framework NiceGUI. Its great for short scripts, dashboards, robotics projects, IoT solutions, smart home automation, machine learning and websites:
 
 ```py
 from nicegui import ui

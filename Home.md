@@ -41,5 +41,4 @@ This is unfortunate because it often starts hallucinating instead of admitting i
 While it would be great to have a ChatGPT plugin which provides NiceGUI knowledge through a database, we can simply use [this prompt text](Chat-GPT-4-Prompt) which can be copy-and-pasted into ChatGPT at the start of a conversation.
 This will provide ChatGPT with the basic concepts of NiceGUI.
 
-You can also use the text as part of your [custom instructions](https://openai.com/blog/custom-instructions-for-chatgpt).
-Unfortunately this feature is only available for Pro users.
+You can also use a [short text](ChatGPT-Custom-Instructions) as part of your [custom instructions](https://openai.com/blog/custom-instructions-for-chatgpt).

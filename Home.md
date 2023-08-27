@@ -27,11 +27,12 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 
 ## Wiki
 
-- [Search as You Type](Search-as-You-Type): Build the cocktail recipes example step-by-step. 
+- [Search as You Type](Search-as-You-Type): Build the cocktail recipes example step-by-step.
 
 ## Postings
 
 - [How I Took My Python Apps to The Next Level With GUI Framework For Machine Learning & Data Science](https://medium.com/mlearning-ai/how-i-took-my-python-apps-to-the-next-level-with-gui-framework-for-machine-learning-and-data-1333508a330f)
+- [Getting started guide in Chinese](https://aitechtogether.com/python/138312.html)
 
 # ChatGPT
 

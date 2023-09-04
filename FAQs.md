@@ -173,8 +173,10 @@ This data is only stored in the browser cookie and available in memory to the Py
 
 It might be that you are running Gunicorn or another load balancer with multiple workers.
 In that case the websocket connection may not be delivered to the same instance which created the html page.
-To avoid that you need switch to another more sophisticated load balancer like Traefix, Nginx or HAProxy which support sticky sessions.
+To avoid that you need switch to another more sophisticated load balancer like Traefic, Nginx or HAProxy which support sticky sessions.
+A simpler alternative is to just use a single worker and embrace async/await where an event loop ensures high speed concurrency.
 See the feature request about [multiple worker support](https://github.com/zauberzeug/nicegui/discussions/1539) for details.
+
 
 ## Why are all browser tabs/windows showing the same content?
 

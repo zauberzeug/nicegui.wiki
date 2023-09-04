@@ -27,6 +27,8 @@ RUN pip install quotes
 COPY . /app
 ```
 
+It's good practice to define a concrete version number instead of zauberzeug/nicegui:latest to ensure you do not run into version conflicts if   you deploy again in a few weeks (and `latest` may have changed).
+
 ## Step 3: Setup and Launch
 
 1. Install [flyctl](https://fly.io/docs/hands-on/install-flyctl/), the command line interface (CLI) to administer your fly.io deployment.

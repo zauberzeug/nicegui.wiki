@@ -7,6 +7,7 @@ Create a Python file `main.py` with the following content:
 
 ```python
 from nicegui import ui
+from quotes import Quotes
 
 quotes = Quotes()
 ui.button('Quote', on_click=lambda: ui.notify(quotes.random()[1]))

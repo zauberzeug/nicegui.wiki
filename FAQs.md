@@ -180,4 +180,4 @@ See the feature request about [multiple worker support](https://github.com/zaube
 
 ## Why are all browser tabs/windows showing the same content?
 
-Thanks to the [auto-index page](https://nicegui.io/documentation#auto-index_page), NiceGUI is very easy to start with. It also helps when trying or sharing short code snippets and simplifies example code. But [as correctly stated on Discord](https://discord.com/channels/1089836369431498784/1121137650011746385/1121485650424762440), but in 99% of all more complex apps, pages should rather be generated for each user individually using [the `@ui.page` decorator](https://nicegui.io/documentation#page).
+Thanks to the [auto-index page](https://nicegui.io/documentation#auto-index_page), NiceGUI is very easy to start with. It also helps when trying or sharing short code snippets and simplifies example code. But [as correctly stated on Discord](https://discord.com/channels/1089836369431498784/1121137650011746385/1121485650424762440), in 99% of all more complex apps, pages should rather be generated for each user individually using [the `@ui.page` decorator](https://nicegui.io/documentation#page).

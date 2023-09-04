@@ -28,6 +28,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 ## Wiki
 
 - [Search as You Type](Search-as-You-Type): Build the cocktail recipes example step-by-step.
+- [Deploy on fly.io](fly.io-Deployment): Get your web app onto a public server hosted by fly.io.
 
 ## Postings
 

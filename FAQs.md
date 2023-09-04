@@ -167,7 +167,7 @@ NiceGUI does not provide a central data server.
 `app.storage.browser` is an encrypted session cookie which can also hold small amounts of key/value data. 
 This data is only stored in the browser cookie and available in memory to the Python code. The browser data expires after 30 days after not accessing.
 
-# Unexpected Behaviour
+# Unexpected Behaviours
 
 ## How to avoid the "reloading because handshake failed" javascript error message which results in a full page reload?
 

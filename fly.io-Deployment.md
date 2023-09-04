@@ -17,7 +17,7 @@ ui.run()
 
 ## Step 2: Dockerize App
 
-Create a `Dockerfile` which describes the setup of packages you need to run your app:
+Create a `Dockerfile` which describes the setup of your app:
 
 ```Dockerfile
 FROM zauberzeug/nicegui:1.3.13
@@ -31,4 +31,26 @@ COPY . /app
 
 1. Install [flyctl](https://fly.io/docs/hands-on/install-flyctl/), the command line interface (CLI) to administer your fly.io deployment.
 2. Create an account with the terminal command `fly auth signup` or login with `fly auth login`.
-3. Run `fly launch` from inside your project source directory, it will create, configure, and deploy your new application according to the Dockerfile.
+3. Run `fly launch` from inside your project source directory, it will ask for a unique app name and some other informations to create, configure, and deploy your new application.
+
+The `fly launch` command creates a `fly.toml` file which describes your configuration and should resist in your project root dir under version control.
+It should look similar to this:
+
+```yaml
+app = "my-test-app-name"
+primary_region = "fra"
+
+[build]
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+```
+
+## Step 4: Enjoy
+
+Your app is ready to access on https://my-test-app-name.fly.dev/, but of course with your unique app name.

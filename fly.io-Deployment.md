@@ -10,7 +10,8 @@ Create a Python file `main.py` with the following content:
 ```python
 from nicegui import ui
 
-ui.button('Click Me', on_click=lambda: ui.notify('Clicked!'))
+quotes = Quotes()
+ui.button('Quote', on_click=lambda: ui.notify(quotes.random()[1]))
 
 ui.run()
 ```
@@ -22,6 +23,9 @@ Create a `Dockerfile` which describes the setup of packages you need to run your
 ```Dockerfile
 FROM zauberzeug/nicegui:1.3.13
 
+RUN pip install quotes
+
+COPY . /app
 ```
 
 ## Step 3: Setup and Launch

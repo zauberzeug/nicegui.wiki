@@ -22,7 +22,7 @@ Create a `Dockerfile` which describes the setup of your app:
 ```Dockerfile
 FROM zauberzeug/nicegui:1.3.13
 
-RUN pip install quotes
+RUN pip install --no-cache-dir quotes
 
 COPY . /app
 ```

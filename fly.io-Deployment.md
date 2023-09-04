@@ -2,9 +2,7 @@
 
 This tutorial demonstrates how to deploy a NiceGUI application on Fly.io. We assume familiarity with Python, FastAPI, and basic networking.
 
-## Steps
-
-### Step 1: Create a NiceGUI App
+## Step 1: Create a NiceGUI App
 Create a Python file `main.py` with the following content:
 
 ```python

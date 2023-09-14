@@ -27,15 +27,15 @@ RUN pip install --no-cache-dir quotes
 COPY . /app
 ```
 
-Its good practice to define a concrete version number instead of zauberzeug/nicegui:latest to ensure you do not run into version conflicts if   you deploy again in a few weeks (and `latest` may have changed).
+It's good practice to define a concrete version number instead of zauberzeug/nicegui:latest, to ensure you do not run into version conflicts if you deploy again in a few weeks (and `latest` may have changed).
 
 ## Step 3: Setup and Launch
 
 1. Install [flyctl](https://fly.io/docs/hands-on/install-flyctl/), the command line interface (CLI) to administer your fly.io deployment.
 2. Create an account with the terminal command `fly auth signup` or login with `fly auth login`.
-3. Run `fly launch` from inside your project source directory, it will ask for a unique app name and some other informations to create, configure, and deploy your new application.
+3. Run `fly launch` from inside your project source directory. It will ask for a unique app name and some other information to create, configure, and deploy your new application.
 
-The `fly launch` command creates a `fly.toml` file which describes your configuration and should resist in your project root dir under version control.
+The `fly launch` command creates a `fly.toml` file which describes your configuration and should resist in your project root directory under version control.
 It should look similar to this:
 
 ```yaml

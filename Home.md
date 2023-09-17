@@ -17,6 +17,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [GPT-NiceGUI](https://github.com/mggger/gpt-nicegui): uses GPT LLM from openAI in combination with a knowledge database to answer NiceGUI questions and write code
 - [Zauberzeug Website](https://zauberzeug.com): the robotics and software company which maintains NiceGUI also uses it to run their website
 - [ROS2 image display](https://github.com/JensOgorek/image_displaying_example): using NiceGUI to display images received via ROS2 topics as a lean alternative to RViz.
+- [Synth Mapping Helper](https://github.com/adosikas/synth_mapping_helper):helpful tools to assist in making Synth Riders maps
 
 # Tutorials
 

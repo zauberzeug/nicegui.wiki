@@ -147,11 +147,11 @@ The second reason we do this is, that the ROS2 node gets restarted every time Ni
 The usage is quite simple, just run these run commands in two terminals. Afterward, a browser window should have opened with the GUI running on localhost:8080.
 
 Terminal1 :
-```
+```bash
 ros2 run nicegui_image_receiver receiver
 ```
 
 Terminal2 :
-```
+```bash
 ros2 run image_sender sender
 ```

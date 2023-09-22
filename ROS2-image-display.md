@@ -61,3 +61,97 @@ We create a ROS2 node called ImageReceiverNode that subscribes to two image topi
 ```
 We use NiceGUI to create a graphical user interface. The interface includes an empty image display (interactive_image) and a "Switch image" button that calls the switch_image function.
 
+## Image Switcher
+```Python
+    def switch_image(self) -> None:
+        # A simple function to trigger the control variable for the image
+        self.show_img1 = not self.show_img1
+```
+To switch the image source, we use this switch_image function, that gets called when the button is clicked.
+
+## Image Callback Functions 
+```Python
+    def image_callback1(self, msg) -> None:
+        # Check if the first image should be shown
+        if self.show_img1:
+            # Convert the image to a cv::Mat
+            image = self.cv_bridge.imgmsg_to_cv2(msg, desired_encoding='bgr8')
+            # Encode the image to base64
+            base64_image = self.encode_image_to_base64(image)
+            # Set the image source to the base64 string to display it
+            self.sub_image.set_source(f'data:image/png;base64,{base64_image}')
+
+    def image_callback2(self, msg) -> None:
+        #check if the second image should be shown
+        if not self.show_img1:
+            #convert the image to a cv::Mat
+            image = self.cv_bridge.imgmsg_to_cv2(msg, desired_encoding='bgr8')
+            #encode the image to base64
+            base64_image = self.encode_image_to_base64(image)
+            #set the image source to the base64 string to display it
+            self.sub_image.set_source(f'data:image/png;base64,{base64_image}')
+        return
+```
+These are the callback functions for the images. After the callback check if the image display trigger is set correctly, they convert the received image to base64. It gets displayed by setting the source of the interactive_image to the new converted base64 string of the incoming image.
+
+## Encoding Images to Base64
+```Python
+    def encode_image_to_base64(self, image) -> str:
+        # Convert image to binary format
+        _, image_data = cv2.imencode('.png', image)  
+        # Encode the binary image to base64
+        base64_image = base64.b64encode(image_data).decode('utf-8')
+        # Return the base64 string
+        return base64_image
+```
+This is the function that converts the image from a cv::Mat to a base64 string.
+
+## Controlling the ROS2 Node
+```Python
+
+def ros_main() -> None:
+    # Standard ROS2 node initialization
+    print('Starting ROS2...', flush=True)
+    rclpy.init()
+    image_receiver = ImageReceiverNode()
+
+    try:
+        rclpy.spin(image_receiver)
+    except ExternalShutdownException:
+        pass
+```
+The ROS2 node itself gets controlled by this function. This is basically the contents of your main() function in a normal ROS2 node.
+
+## Main Function
+```Python
+def main():
+    pass  # This is originally used as the ROS entry point, but we give the control of the node to NiceGUI.
+```
+Usually, this is the entry point of the ROS2 node. ROS still wants to have this as an entry point set in the `setup.py`.
+
+## Running NiceGUI and Starting the node
+```Python
+
+app.on_startup(lambda: threading.Thread(target=ros_main).start())
+
+# This is for the automatic reloading by NiceGUI/fastapi
+run.APP_IMPORT_STRING = f'{__name__}:app'
+
+# We add reload dirs to watch changes in our package
+ui.run(title='Image Display with NiceGUI', uvicorn_reload_dirs=str(Path(__file__).parent.resolve()))
+```
+The starting of the ROS2 node is handled by NiceGUI. The Node will be started with the `app.on_startup()` function. The node will be started in its own thread as well, since running NiceGUI and the ROS2 node in the same thread causes one to be blocked by the other.
+The second reason we do this is, that the ROS2 node gets restarted every time NiceGUI reloads itself. 
+
+# How to use
+The usage is quite simple, just run these run commands in two terminals. Afterward, a browser window should have opened with the GUI running on localhost:8080.
+
+Terminal1 :
+```
+ros2 run nicegui_image_receiver receiver
+```
+
+Terminal2 :
+```
+ros2 run image_sender sender
+```

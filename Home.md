@@ -18,6 +18,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Zauberzeug Website](https://zauberzeug.com): the robotics and software company which maintains NiceGUI also uses it to run their website
 - [ROS2 image display](https://github.com/JensOgorek/image_displaying_example): using NiceGUI to display images received via ROS2 topics as a lean alternative to RViz.
 - [Synth Mapping Helper](https://github.com/adosikas/synth_mapping_helper): helpful tools to assist in making Synth Riders maps
+- [ROS2 turtlesim joystick](https://github.com/JensOgorek/nicegui_ros_joystick): using NiceGUI's joystick to control turtlesim. 
 
 # Tutorials
 

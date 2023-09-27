@@ -27,8 +27,8 @@ See the question about long running functions below.
 ## Why is my long running function blocking UI updates?
 
 NiceGUI (and the underlying FastAPI) are async frameworks. That means, no io-bound or cpu-bound tasks should be directly executed on the main thread but rather be "awaited". Otherwise they block execution on the main loop. See https://fastapi.tiangolo.com/async/ for a good in-depth explanation. 
-There are great libraries like aiofiles (for writing files async) and httpx (for async requests) or NiceGUIs generic [`run.io_bound`](https://nicegui.io/documentation#running_io-bound_tasks) to do io-bound work.
-Cpu-bound tasks need to be run in another process which can be archived with NiceGUIs [`run.cpu_bound`](https://nicegui.io/documentation#running_cpu-bound_tasks).
+There are great libraries like aiofiles (for writing files async) and httpx (for async requests) or NiceGUIs generic [`run.io_bound`](https://nicegui.io/documentation#running_i/o-bound_tasks) to do io-bound work (eg. if waiting for data).
+Cpu-bound tasks need to be run in another process which can be archived with NiceGUIs [`run.cpu_bound`](https://nicegui.io/documentation#running_cpu-bound_tasks) (eg. if having something compute-heavy).
 See our examples [ffmepg](https://github.com/zauberzeug/nicegui/blob/main/examples/ffmpeg_extract_images/main.py), [opencv webcam](https://github.com/zauberzeug/nicegui/blob/main/examples/opencv_webcam/main.py), [search-as-you-type](https://github.com/zauberzeug/nicegui/blob/6950a664f09889bb47fbe29ebe96690cbed89be1/examples/search_as_you_type/main.py), [progress](https://github.com/zauberzeug/nicegui/blob/main/examples/progress/main.py) and the [script executor](https://github.com/zauberzeug/nicegui/blob/main/examples/script_executor/main.py) which could be helpful.
 
 

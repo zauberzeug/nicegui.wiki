@@ -4,6 +4,10 @@ In this example, we'll create an application that uses ROS2 to subscribe to two 
 
 The source code of this example can be found here: [ROS2 image display](https://github.com/zauberzeug/ros_nicegui_image_example)
 
+<p align="center">
+ <img src="https://github.com/zauberzeug/ros_nicegui_image_example/blob/main/image_switcher.gif" width="500">
+</p>
+
 # Prerequisites
 
 Before getting started, make sure you have the following installed:

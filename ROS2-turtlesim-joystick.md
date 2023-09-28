@@ -4,6 +4,10 @@ In this example, we'll create an application that uses the NiceGUI joystick to c
 
 The source code of this example can be found here: [turtlesim joystick](https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick)
 
+<p align="center">
+ <img src="https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick/blob/main/example.png" width="850">
+</p>
+
 # Prerequisites
 
 Before getting started, make sure you have the following installed:

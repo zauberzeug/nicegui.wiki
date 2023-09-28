@@ -136,7 +136,7 @@ The starting of the ROS2 node is handled by NiceGUI. The Node will be started wi
 The second reason we do this is, that the ROS2 node gets restarted every time NiceGUI reloads itself. 
 
 # How to use
-The usage is quite simple, just run these run commands in two terminals. Afterward, a browser window should have opened with the GUI running on localhost:8080.
+The usage is quite simple, just run these commands in two terminals. Afterward, a browser window should have opened with the GUI running on localhost:8080.
 
 Note: This node is not continuously sending. It will send a new twist command on change of the joystick.
 

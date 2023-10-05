@@ -16,9 +16,10 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [RoSys](https://rosys.io/): an easy-to-use robot system with a similar purpose as ROS/ROS2 from the NiceGUI maintainers
 - [GPT-NiceGUI](https://github.com/mggger/gpt-nicegui): uses GPT LLM from openAI in combination with a knowledge database to answer NiceGUI questions and write code
 - [Zauberzeug Website](https://zauberzeug.com): the robotics and software company which maintains NiceGUI also uses it to run their website
-- [ROS2 image display](https://github.com/zauberzeug/ros_nicegui_image_example): using NiceGUI to display images received via ROS2 topics as a lean alternative to RViz.
+- [ROS2 image display](https://github.com/zauberzeug/ros_nicegui_image_example): using NiceGUI to display images received via ROS2 topics as a lean alternative to RViz
 - [Synth Mapping Helper](https://github.com/adosikas/synth_mapping_helper): helpful tools to assist in making Synth Riders maps
-- [ROS2 turtlesim joystick](https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick): using NiceGUI's joystick to control turtlesim. 
+- [ROS2 turtlesim joystick](https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick): using NiceGUI's joystick to control turtlesim
+- [ODrive GUI](https://github.com/zauberzeug/odrive-gui): web-based GUI to tweak and debug the ODrive motor controller
 
 # Tutorials
 

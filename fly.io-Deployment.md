@@ -6,14 +6,18 @@ This tutorial demonstrates how to deploy a NiceGUI application on Fly.io.
 Create a Python file `main.py` with the following content:
 
 ```python
+import os
 from nicegui import ui
 from quotes import Quotes
 
 quotes = Quotes()
 ui.button('Quote', on_click=lambda: ui.notify(quotes.random()[1]))
 
-ui.run()
+ui.run(reload='FLY_ALLOC_ID' not in os.environ)
 ```
+
+The `ui.run` parameter `reload='FLY_ALLOC_ID' not in os.environ` will disable auto-reloading when deployed on fly.io.
+This is crucial because you do not want your production server to restart if some files change.
 
 ## Step 2: Dockerize App
 

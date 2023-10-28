@@ -31,6 +31,7 @@ There are great libraries like aiofiles (for writing files async) and httpx (for
 Cpu-bound tasks need to be run in another process which can be archived with NiceGUIs [`run.cpu_bound`](https://nicegui.io/documentation#running_cpu-bound_tasks) (eg. if having something compute-heavy).
 See our examples [ffmepg](https://github.com/zauberzeug/nicegui/blob/main/examples/ffmpeg_extract_images/main.py), [opencv webcam](https://github.com/zauberzeug/nicegui/blob/main/examples/opencv_webcam/main.py), [search-as-you-type](https://github.com/zauberzeug/nicegui/blob/6950a664f09889bb47fbe29ebe96690cbed89be1/examples/search_as_you_type/main.py), [progress](https://github.com/zauberzeug/nicegui/blob/main/examples/progress/main.py) and the [script executor](https://github.com/zauberzeug/nicegui/blob/main/examples/script_executor/main.py) which could be helpful.
 
+If a page builder decorated with `ui.page` is not marked as `async`, FastAPI will [run it in a background thread](https://fastapi.tiangolo.com/async/#path-operation-functions:~:text=When%20you%20declare,block%20the%20server). That means you can very-well use io-blocking code like file reading, database access or requests in these functions without pausing the main thread. Just be aware that a later refactoring to make the page builder async will break your code. Thats why we advise against relying on this pattern as much as possible.
 
 ## Why is the last element of my for-loop used in every step?
 

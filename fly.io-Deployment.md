@@ -47,6 +47,7 @@ app = "my-test-app-name"
 primary_region = "fra"
 
 [build]
+dockerfile="Dockerfile"
 
 [http_service]
   internal_port = 8080
@@ -57,6 +58,9 @@ primary_region = "fra"
   processes = ["app"]
 ```
 
-## Step 4: Enjoy
+## Step 4: Deploy
+Run `fly deploy` from inside your project source directory.
+
+## Step 5: Enjoy
 
 Your app is ready to access on https://my-test-app-name.fly.dev/, but of course with your unique app name.

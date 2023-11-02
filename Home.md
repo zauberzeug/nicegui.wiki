@@ -21,6 +21,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Synth Mapping Helper](https://github.com/adosikas/synth_mapping_helper): helpful tools to assist in making Synth Riders maps
 - [ROS2 turtlesim joystick](https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick): using NiceGUI's joystick to control turtlesim
 - [ODrive GUI](https://github.com/zauberzeug/odrive-gui): web-based GUI to tweak and debug the ODrive motor controller
+- [Broh5](https://github.com/nghia-vo/broh5): (Bro)wser-based GUI (H)DF(5) Viewer, implemented with Model-View-Controller pattern and a monolitic version as comparision
 
 # Tutorials
 

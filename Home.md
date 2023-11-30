@@ -22,6 +22,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [ROS2 turtlesim joystick](https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick): using NiceGUI's joystick to control turtlesim
 - [ODrive GUI](https://github.com/zauberzeug/odrive-gui): web-based GUI to tweak and debug the ODrive motor controller
 - [Broh5](https://github.com/nghia-vo/broh5): (Bro)wser-based GUI (H)DF(5) Viewer, implemented with Model-View-Controller pattern and a monolitic version as comparision
+- [Slaanesh](https://github.com/h-quer/Slaanesh): a game tracker, allowing for keeping track of games played as well as maintaining a wishlist and backlog
 
 # Tutorials
 

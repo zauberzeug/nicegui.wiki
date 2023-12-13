@@ -27,8 +27,8 @@ See the question about long running functions below.
 ## Why is my long running function blocking UI updates?
 
 NiceGUI (and the underlying FastAPI) are async frameworks. That means, no io-bound or cpu-bound tasks should be directly executed on the main thread but rather be "awaited". Otherwise they block execution on the main loop. See https://fastapi.tiangolo.com/async/ for a good in-depth explanation. 
-There are great libraries like aiofiles (for writing files async) and httpx (for async requests) or NiceGUIs generic [`run.io_bound`](https://nicegui.io/documentation#running_i/o-bound_tasks) to do io-bound work (eg. if waiting for data).
-Cpu-bound tasks need to be run in another process which can be achieved with NiceGUI's [`run.cpu_bound`](https://nicegui.io/documentation#running_cpu-bound_tasks) (eg. if having something compute-heavy).
+There are great libraries like aiofiles (for writing files async) and httpx (for async requests) or NiceGUIs generic [`run.io_bound`](https://nicegui.io/documentation/section_action_events#running_i_o-bound_tasks) to do io-bound work (eg. if waiting for data).
+Cpu-bound tasks need to be run in another process which can be achieved with NiceGUI's [`run.cpu_bound`](https://nicegui.io/documentation/section_action_events#running_cpu-bound_tasks) (eg. if having something compute-heavy).
 See our examples [ffmepg](https://github.com/zauberzeug/nicegui/blob/main/examples/ffmpeg_extract_images/main.py), [opencv webcam](https://github.com/zauberzeug/nicegui/blob/main/examples/opencv_webcam/main.py), [search-as-you-type](https://github.com/zauberzeug/nicegui/blob/6950a664f09889bb47fbe29ebe96690cbed89be1/examples/search_as_you_type/main.py), [progress](https://github.com/zauberzeug/nicegui/blob/main/examples/progress/main.py) and the [script executor](https://github.com/zauberzeug/nicegui/blob/main/examples/script_executor/main.py) which could be helpful.
 
 If a page builder decorated with `@ui.page` is not marked as `async`, FastAPI will [run it in a background thread](https://fastapi.tiangolo.com/async/#path-operation-functions:~:text=When%20you%20declare,block%20the%20server). That means you can very-well use io-blocking code like file reading, database access or requests in these functions without pausing the main thread. Just be aware that a later refactoring to make the page builder async will break your code. Thats why we advise against relying on this pattern as much as possible.
@@ -127,7 +127,7 @@ Binding is for automatically updating *individual* UI elements when certain valu
 It cannot be achieved with the [`ui.upload`](https://nicegui.io/documentation/upload) element because it uses the internal file picker dialog of the browser. For security reasons the browser does not provide the full path of the selected files. See [#283](https://github.com/zauberzeug/nicegui/discussions/283) and [#269](https://github.com/zauberzeug/nicegui/discussions/269) for more details.
 
 But we have build an example to show [a custom local file browser](https://github.com/zauberzeug/nicegui/tree/main/examples/local_file_picker) which acts on the filesystem of the running app (e.g. picking files from the server, not the user machine running the browser).
-If you are in [native mode](https://nicegui.io/documentation#native_mode) you can also use the system file picker which provides the paths:
+If you are in [native mode](https://nicegui.io/documentation/section_configuration_deployment#native_mode) you can also use the system file picker which provides the paths:
 
 ```py
 from nicegui import app, ui
@@ -189,7 +189,7 @@ See the feature request about [multiple worker support](https://github.com/zaube
 
 ## Why are all browser tabs/windows showing the same content?
 
-Thanks to the [auto-index page](https://nicegui.io/documentation#auto-index_page), NiceGUI is very easy to start with. It also helps when trying or sharing short code snippets and simplifies example code. But [as correctly stated on Discord](https://discord.com/channels/1089836369431498784/1121137650011746385/1121485650424762440), in 99% of all more complex apps, pages should rather be generated for each user individually using [the `@ui.page` decorator](https://nicegui.io/documentation#page).
+Thanks to the [auto-index page](https://nicegui.io/documentation/section_pages_routing#auto-index_page), NiceGUI is very easy to start with. It also helps when trying or sharing short code snippets and simplifies example code. But [as correctly stated on Discord](https://discord.com/channels/1089836369431498784/1121137650011746385/1121485650424762440), in 99% of all more complex apps, pages should rather be generated for each user individually using [the `@ui.page` decorator](https://nicegui.io/documentation/page).
 
 ## Why am I seeing ERROR 10048?
 

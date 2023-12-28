@@ -39,7 +39,7 @@ It's good practice to define a concrete version number instead of zauberzeug/nic
 2. Create an account with the terminal command `fly auth signup` or login with `fly auth login`.
 3. Run `fly launch` from inside your project source directory. It will ask for a unique app name and some other information to create, configure, and deploy your new application.
 
-The `fly launch` command creates a `fly.toml` file which describes your configuration and should resist in your project root directory under version control.
+The `fly launch` command creates a `fly.toml` file which describes your configuration and should exist in your project root directory under version control.
 It should look similar to this:
 
 ```yaml

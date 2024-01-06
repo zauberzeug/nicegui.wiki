@@ -61,7 +61,7 @@ But with `i=i` the label is created using a local copy.
 
 ## Why is my code executed twice?
 
-You are probably using `reload=True` which runs the main code once and then spawnes a subprocess which is killed and relaunched on file change. To avoid evaluation of your code in the first "init" you have several options:
+You are probably using `reload=True` which runs the main code once and then spawns a subprocess which is killed and relaunched on file change. To avoid evaluation of your code in the first "init" you have several options:
 
 - Use `ui.run(reload=False)`. Of course, you loose the handy auto-reload feature. But for production this might be the way to go.
 

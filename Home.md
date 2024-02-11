@@ -24,6 +24,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Broh5](https://github.com/nghia-vo/broh5): (Bro)wser-based GUI (H)DF(5) Viewer, implemented with Model-View-Controller pattern and a monolitic version as comparision
 - [Slaanesh](https://github.com/h-quer/Slaanesh): a game tracker, allowing for keeping track of games played as well as maintaining a wishlist and backlog
 - [OpenLLM](https://github.com/alikalik9/openllm): Chat with various LLM Models
+- [NiceGUI WebSerial](https://github.com/zauberzeug/nicegui/discussions/334): Uses JavaScript webserial API to control NeoPixel LEDs at the client with Python code running on a server.
 
 # Tutorials
 

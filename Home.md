@@ -5,6 +5,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 
 # Community Projects
 
+- [LLM Chat Example](https://github.com/microsoft/nodeengine/blob/main/examples/apps/simple-chat-client/README.md): Microsoft demos their Node Engine with a NiceGUI driven GUI to interact with OpenAI models.
 - [Discord Oauth with NiceGUI and Zenora](https://github.com/FlynV/NiceGUI-Discord-Oauth2): A simple integration of Discord Oauth to login and logout using NiceGUI and Zenora's Discord API Wraper. 
 - [CatDesign](https://github.com/ofenbach/CatDesign): a comprehensive design system offering a set of pre-styled components and features that are readily usable
 - [LangChain UI](https://github.com/wptmdoorn/simple_nicegui_langchain_ui): Adaptation of the [chat example](https://github.com/zauberzeug/nicegui/blob/main/examples/chat_app/main.py) to work with an AI large language model

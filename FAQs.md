@@ -156,6 +156,11 @@ ui.button('choose file', on_click=choose_file)
 ui.run(native=True)
 ```
 
+## Why is everyone seeing the same content?
+
+In its simplest form NiceGUI elements are all shared between clients through the so called "auto-index client".
+If you want private pages you should use [page-builder functions marked with the `@ui.page` decorator](https://nicegui.io/documentation/page).
+
 # Styling
 
 ## Should I use Quasar or Tailwind for styling?

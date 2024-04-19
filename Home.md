@@ -41,6 +41,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 
 - [Search as You Type](Search-as-You-Type): Build the cocktail recipes example step-by-step.
 - [Deploy on fly.io](fly.io-Deployment): Get your web app onto a public server hosted by fly.io.
+- [Deploy in Google Cloud Run](Cloud-Run-Deployment): Install your web app on a server hosted by Google.
 - [ROS2 turtlesim joystick](ROS2-turtlesim-joystick): How ROS2 works with NiceGUI for the turtlesim tutorial.
 - [ROS2 image receiver](ROS2-image-display): How ROS2 works with NiceGUI based on the ROS2 image display example.
 

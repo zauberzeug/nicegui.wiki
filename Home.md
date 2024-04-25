@@ -51,6 +51,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Getting started guide in Chinese](https://aitechtogether.com/python/138312.html)
 - [Discover NiceGUI: The Ultimate GUI Structure](https://amazon-mission.org/archives/1040)
 - [NiceGUI: How to create stunning web interfaces in Python with minimal code](https://python.plainenglish.io/nicegui-how-to-create-stunning-web-interfaces-in-python-with-minimal-code-7d33fdac998e)
+- [Tutorial on deployment at Hetzner Online GmbH](https://github.com/hetzneronline/community-content/blob/master/tutorials/deploy-nicegui/01.en.md)
 
 # ChatGPT
 

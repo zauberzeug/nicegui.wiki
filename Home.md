@@ -5,30 +5,41 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 
 # Community Projects
 
-- [Card Index](https://card-index.com/): It's like IMDb but for credit cards.
+## Extensions and Libraries
+
+- [RoSys](https://rosys.io/): an easy-to-use robot system with a similar purpose as ROS/ROS2 from the NiceGUI maintainers
+- [Tabulator](https://github.com/CrystalWindSnake/nicegui-tabulator): Great package to create tables using the [Tabulator](https://github.com/olifolkerd/tabulator) library.
+- [ex4nicegui](https://github.com/CrystalWindSnake/ex4nicegui): An extension library with built-in responsive components and data-responsive interface programming.
+- [CatDesign](https://github.com/ofenbach/CatDesign): a comprehensive design system offering a set of pre-styled components and features that are readily usable
+- [OpenLLM](https://github.com/alikalik9/openllm): Chat with various LLM Models
+- [NiceGUI WebSerial](https://github.com/zauberzeug/nicegui/discussions/334): Uses JavaScript webserial API to control NeoPixel LEDs at the client with Python code running on a server.
+- [FIEF Web App Demo using NiceGUI](https://github.com/ClaudioBsh/publicdemos/releases): Uses Traefik, FastAPI, FIEF, PostgreSQL, Redis, HTML, NiceGUI, Bash Scripts, Docker-Compose
+
+# Examples
+
 - [LLM Chat Example](https://github.com/microsoft/nodeengine/blob/main/examples/apps/simple-chat-client/README.md): Microsoft demos their Node Engine with a NiceGUI driven GUI to interact with OpenAI models.
 - [Discord Oauth with NiceGUI and Zenora](https://github.com/FlynV/NiceGUI-Discord-Oauth2): A simple integration of Discord Oauth to login and logout using NiceGUI and Zenora's Discord API Wraper. 
-- [CatDesign](https://github.com/ofenbach/CatDesign): a comprehensive design system offering a set of pre-styled components and features that are readily usable
 - [LangChain UI](https://github.com/wptmdoorn/simple_nicegui_langchain_ui): Adaptation of the [chat example](https://github.com/zauberzeug/nicegui/blob/main/examples/chat_app/main.py) to work with an AI large language model
+- [Azure Deployment](https://github.com/Joey40/NiceGuiTest): example that shows one method of deploying a NiceGUI container in Azure Container Apps (ACA) using GitHub Actions
+- [Speakscribe](https://github.com/chapig/speakscribe): a web app that lets you transcribe audio using OpenAI and chat with a bot
+- [GPT-NiceGUI](https://github.com/mggger/gpt-nicegui): uses GPT LLM from OpenAI in combination with a knowledge database to answer NiceGUI questions and write code
+- [Zauberzeug Website](https://zauberzeug.com): the robotics and software company which maintains NiceGUI also uses it to run their website
+- [ROS2 image display](https://github.com/zauberzeug/ros_nicegui_image_example): using NiceGUI to display images received via ROS2 topics as a lean alternative to RViz
+- [ROS2 turtlesim joystick](https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick): using NiceGUI's joystick to control turtlesim
+
+## Applications
+
+- [Card Index](https://card-index.com/): It's like IMDb but for credit cards.
 - [Pinger](https://github.com/dyipon/pinger): simple network utility
 - [Hush](https://github.com/natankeddem/hush): a Docker based fan controller
 - [RoutineButler](https://youtu.be/bQzgBweQZKI): administer user-set routines and leverages the lockbox to motivate the user to complete them with a kiosk mode on Raspberry Pi
 - [Nanoleaf Control](https://github.com/RobinSchfr/Lightning-control-for-Nanoleaf): control Nanoleaf lights and create effects in a more convenient way
-- [Azure Deployment](https://github.com/Joey40/NiceGuiTest): example that shows one method of deploying a NiceGUI container in Azure Container Apps (ACA) using GitHub Actions
-- [Speakscribe](https://github.com/chapig/speakscribe): a web app that lets you transcribe audio using OpenAI and chat with a bot
-- [RoSys](https://rosys.io/): an easy-to-use robot system with a similar purpose as ROS/ROS2 from the NiceGUI maintainers
-- [GPT-NiceGUI](https://github.com/mggger/gpt-nicegui): uses GPT LLM from openAI in combination with a knowledge database to answer NiceGUI questions and write code
-- [Zauberzeug Website](https://zauberzeug.com): the robotics and software company which maintains NiceGUI also uses it to run their website
-- [ROS2 image display](https://github.com/zauberzeug/ros_nicegui_image_example): using NiceGUI to display images received via ROS2 topics as a lean alternative to RViz
 - [Synth Mapping Helper](https://github.com/adosikas/synth_mapping_helper): helpful tools to assist in making Synth Riders maps
-- [ROS2 turtlesim joystick](https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick): using NiceGUI's joystick to control turtlesim
 - [ODrive GUI](https://github.com/zauberzeug/odrive-gui): web-based GUI to tweak and debug the ODrive motor controller
 - [Broh5](https://github.com/nghia-vo/broh5): (Bro)wser-based GUI (H)DF(5) Viewer, implemented with Model-View-Controller pattern and a monolitic version as comparision
 - [Slaanesh](https://github.com/h-quer/Slaanesh): a game tracker, allowing for keeping track of games played as well as maintaining a wishlist and backlog
-- [OpenLLM](https://github.com/alikalik9/openllm): Chat with various LLM Models
-- [NiceGUI WebSerial](https://github.com/zauberzeug/nicegui/discussions/334): Uses JavaScript webserial API to control NeoPixel LEDs at the client with Python code running on a server.
-- [FIEF Web App Demo using NiceGUI](https://github.com/ClaudioBsh/publicdemos/releases): Uses Traefik, FastAPI, FIEF, PostgreSQL, Redis, HTML, NiceGUI, Bash Scripts, Docker-Compose
 - [Monoquant](https://monoquant.com/): A no-code trading strategy editor with backtesting, AI and much more.
+
 
 # Tutorials
 

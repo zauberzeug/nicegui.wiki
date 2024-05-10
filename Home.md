@@ -15,7 +15,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [NiceGUI WebSerial](https://github.com/zauberzeug/nicegui/discussions/334): Uses JavaScript webserial API to control NeoPixel LEDs at the client with Python code running on a server.
 - [FIEF Web App Demo using NiceGUI](https://github.com/ClaudioBsh/publicdemos/releases): Uses Traefik, FastAPI, FIEF, PostgreSQL, Redis, HTML, NiceGUI, Bash Scripts, Docker-Compose
 
-# Examples
+## Examples
 
 - [LLM Chat Example](https://github.com/microsoft/nodeengine/blob/main/examples/apps/simple-chat-client/README.md): Microsoft demos their Node Engine with a NiceGUI driven GUI to interact with OpenAI models.
 - [Discord Oauth with NiceGUI and Zenora](https://github.com/FlynV/NiceGUI-Discord-Oauth2): A simple integration of Discord Oauth to login and logout using NiceGUI and Zenora's Discord API Wraper. 

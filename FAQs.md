@@ -53,7 +53,7 @@ Do not use this in production because it will significantly slow down execution.
 
 See below.
 
-## Why have all my elements the same value?
+## Why do all my elements have the same value?
 
 You are probably experiencing Python's "late binding".
 

@@ -13,6 +13,16 @@ Make it worth their time.
 **If you encounter a bug or other issue with NiceGUI,** 
 the best way to report it is by opening a new issue on our [GitHub repository](https://github.com/zauberzeug/nicegui).
 
+## Why is it important to provide a minimal reproducible example?
+
+When you're asking for help, it is important to provide a [minimal executable example (MRE)](https://en.wikipedia.org/wiki/Minimal_reproducible_example), if possible. Here is why:
+
+- By providing an MRE, you increase the chances of getting a quick and accurate response to your question. People are more likely to help when they can easily reproduce the problem and test their solutions.
+
+- It also helps you understand your problem better by isolating the issue and removing any unnecessary code. This can lead to a better understanding of the problem and potential solutions.
+
+When creating an MRE, make sure to remove any code that is not directly related to the issue, while keeping the example complete and runnable. This includes imports, functions, and data. Keep the example as simple as possible while still demonstrating the problem.
+
 ## My English is not so good, what can I do?
 
 Write your question/suggestion/info in your main language and translate it with an online tool like Google Translate, ChatGPT or similar.

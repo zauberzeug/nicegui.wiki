@@ -14,6 +14,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [OpenLLM](https://github.com/alikalik9/openllm): Chat with various LLM Models
 - [NiceGUI WebSerial](https://github.com/zauberzeug/nicegui/discussions/334): Uses JavaScript webserial API to control NeoPixel LEDs at the client with Python code running on a server.
 - [FIEF Web App Demo using NiceGUI](https://github.com/ClaudioBsh/publicdemos/releases): Uses Traefik, FastAPI, FIEF, PostgreSQL, Redis, HTML, NiceGUI, Bash Scripts, Docker-Compose
+- [NiceGUI CRUD-Component](https://pypi.org/project/niceguicrud/): User interface for your python object lists, Create, Update and Delete items, configure automatically from pydantic BaseModel settings
 
 ## Examples
 

@@ -41,6 +41,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Slaanesh](https://github.com/h-quer/Slaanesh): a game tracker, allowing for keeping track of games played as well as maintaining a wishlist and backlog
 - [Monoquant](https://monoquant.com/): A no-code trading strategy editor with backtesting, AI and much more.
 - [Beaver Habits Tracker](https://github.com/daya0576/beaverhabits): A light-weighted web app to track your fleeting life.
+- [Sonos Moments](https://github.com/falkoschindler/sonos_moments): A simple web app to control Sonos speakers.
 
 # Tutorials
 

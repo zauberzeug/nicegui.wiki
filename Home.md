@@ -27,6 +27,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Zauberzeug Website](https://zauberzeug.com): the robotics and software company which maintains NiceGUI also uses it to run their website
 - [ROS2 image display](https://github.com/zauberzeug/ros_nicegui_image_example): using NiceGUI to display images received via ROS2 topics as a lean alternative to RViz
 - [ROS2 turtlesim joystick](https://github.com/zauberzeug/ros_nicegui_turtlesim_joystick): using NiceGUI's joystick to control turtlesim
+- [Sonos Moments](https://github.com/falkoschindler/sonos_moments): A simple web app to control Sonos speakers
 
 ## Applications
 

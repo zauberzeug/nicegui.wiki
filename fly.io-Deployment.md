@@ -68,4 +68,4 @@ Your app is ready to access on https://my-test-app-name.fly.dev/, but of course 
 ## Next Steps
 
 The deployment will only work as expected with a single instance (per region).
-To allow load balancing you need to have something like sticky sessions and shared data storage; both not trivial to implement on fly.io.
+To allow load balancing you need to have something like sticky sessions and shared data storage; both not trivial to implement on fly.io. See https://github.com/zauberzeug/fly_fastapi_socketio for some guidance.

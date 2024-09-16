@@ -62,7 +62,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 
 ## Postings
 
-- [How I Took My Python Apps to The Next Level With GUI Framework For Machine Learning & Data Science](https://medium.com/mlearning-ai/how-i-took-my-python-apps-to-the-next-level-with-gui-framework-for-machine-learning-and-data-1333508a330f)
+
 - [Getting started guide in Chinese](https://aitechtogether.com/python/138312.html)
 - [NiceGUI: How to create stunning web interfaces in Python with minimal code](https://python.plainenglish.io/nicegui-how-to-create-stunning-web-interfaces-in-python-with-minimal-code-7d33fdac998e)
 - [Tutorial on deployment at Hetzner Online GmbH](https://github.com/hetzneronline/community-content/blob/master/tutorials/deploy-nicegui/01.en.md)

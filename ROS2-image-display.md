@@ -162,7 +162,7 @@ ros2 run image_sender sender
 ```
 
 ## Start with ros2 run
-If you want to start the code with `ros2 run` you have to add the following to the code ([example code](https://github.com/zauberzeug/ros_nicegui_image_example/tree/ros2_run_style)). This is a workaround to let ros2 start the node, but let NiceGUI run it.
+If you want to start the code with `ros2 run` inside of a package, you have to add the following to the code ([example code](https://github.com/zauberzeug/ros_nicegui_image_example/tree/ros2_run_style)). This is a workaround to let ros2 start the node, but let NiceGUI run it.
 You might want to deactivate reload since there is a bug with uvicorn, that will watch more then just your set folder for reloads. The same goes for reload exclude, which will be ignored.
 
 ```python

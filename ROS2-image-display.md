@@ -160,3 +160,15 @@ Terminal2 :
 ```bash
 ros2 run image_sender sender
 ```
+
+## Start with ros2 run
+If you want to start the code with `ros2 run` you have to add the following to the code ([example code](https://github.com/zauberzeug/ros_nicegui_image_example/tree/ros2_run_style)). This is a workaround to let ros2 start the node, but let NiceGUI run it.
+You might want to deactivate reload since there is a bug with uvicorn, that will watch more then just your set folder for reloads. The same goes for reload exclude, which will be ignored.
+
+```python
+def main():
+    pass # NOTE: This is originally used as the ROS entry point, but we give the control of the node to NiceGUI.
+
+ui_run.APP_IMPORT_STRING = f'{__name__}:app'
+```
+

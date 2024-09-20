@@ -136,7 +136,7 @@ Note: This node is not continuously sending. It will send a new twist command on
 
 Terminal1 :
 ```bash
-python3 joystick 
+python3 joystick.py
 ```
 In this version of this tutorial, we start the script directly with python.
 In ROS2, you can run nodes directly with python3 because the ROS2 initialization uses standard Python APIs, but you must source your ROS2 distribution beforehand to ensure the environment is correctly set.

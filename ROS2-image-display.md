@@ -29,7 +29,7 @@ from sensor_msgs.msg import Image
 from cv_bridge import CvBridge
 import cv2
 
-from nicegui import app, globals, run, ui
+from nicegui import app, Client, ui
 import threading
 from pathlib import Path
 from rclpy.executors import ExternalShutdownException
@@ -123,6 +123,9 @@ def ros_main() -> None:
         rclpy.spin(image_receiver)
     except ExternalShutdownException:
         pass
+    finally:
+        image_receiver.destroy_node()
+        rclpy.shutdown()
 ```
 The ROS2 node itself gets controlled by this function. This is basically the contents of your main() function in a normal ROS2 node.
 
@@ -138,13 +141,10 @@ Usually, this is the entry point of the ROS2 node. ROS still wants to have this 
 
 app.on_startup(lambda: threading.Thread(target=ros_main).start())
 
-# This is for the automatic reloading by NiceGUI/fastapi
-run.APP_IMPORT_STRING = f'{__name__}:app'
-
 # We add reload dirs to watch changes in our package
 ui.run(title='Image Display with NiceGUI', uvicorn_reload_dirs=str(Path(__file__).parent.resolve()))
 ```
-The starting of the ROS2 node is handled by NiceGUI. The Node will be started with the `app.on_startup()` function. The node will be started in its own thread as well, since running NiceGUI and the ROS2 node in the same thread causes one to be blocked by the other.
+The starting of the ROS2 node is handled by NiceGUI. The Node will be started with the `app.on_startup()` function. The node will be started in its own thread directly, since running NiceGUI and the ROS2 node in the same thread causes one to be blocked by the other.
 The second reason we do this is, that the ROS2 node gets restarted every time NiceGUI reloads itself. 
 
 # How to use
@@ -152,8 +152,9 @@ The usage is quite simple, just run these run commands in two terminals. Afterwa
 
 Terminal1 :
 ```bash
-ros2 run nicegui_image_receiver receiver
+python3 receiver.py
 ```
+In this version of this tutorial, we start the script directly with python. In ROS2, you can run nodes directly with python3 because the ROS2 initialization uses standard Python APIs, but you must source your ROS2 distribution beforehand to ensure the environment is correctly set.
 
 Terminal2 :
 ```bash

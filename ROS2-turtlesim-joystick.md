@@ -28,7 +28,7 @@ from rclpy.node import Node
 from rclpy.executors import ExternalShutdownException
 from geometry_msgs.msg import Twist
 
-from nicegui import app, globals, run, ui
+from nicegui import app, Client, ui
 import threading
 from pathlib import Path
 ```
@@ -118,20 +118,10 @@ def ros_main() -> None:
 ```
 The ROS2 node itself gets controlled by this function. This is basically the contents of your main() function in a normal ROS2 node.
 
-## Main Function
-```Python
-def main():
-    pass  # This is originally used as the ROS entry point, but we give the control of the node to NiceGUI.
-```
-Usually, this is the entry point of the ROS2 node. ROS still wants to have this as an entry point set in the `setup.py`.
-
 ## Running NiceGUI and Starting the node
 ```Python
 
 app.on_startup(lambda: threading.Thread(target=ros_main).start())
-
-# This is for the automatic reloading by NiceGUI/fastapi
-run.APP_IMPORT_STRING = f'{__name__}:app'
 
 # We add reload dirs to watch changes in our package
 ui.run(title='Turtlesim Joystick',uvicorn_reload_dirs=str(Path(__file__).parent.resolve()))
@@ -146,10 +136,23 @@ Note: This node is not continuously sending. It will send a new twist command on
 
 Terminal1 :
 ```bash
-ros2 run ros_nicegui_turtlesim_joystick joystick 
+python3 joystick 
 ```
+In this version of this tutorial, we start the script directly with python.
+In ROS2, you can run nodes directly with python3 because the ROS2 initialization uses standard Python APIs, but you must source your ROS2 distribution beforehand to ensure the environment is correctly set.
 
 Terminal2 :
 ```bash
 ros2 run turtlesim turtlesim_node 
+```
+
+## Start with ros2 run
+If you want to start the code with `ros2 run` inside of a package, you have to add the following to the code ([example code](https://github.com/zauberzeug/ros_nicegui_image_example/tree/ros2_run_style)). This is a workaround to let ros2 start the node, but let NiceGUI run it.
+You might want to deactivate reload since there is a bug with uvicorn, that will watch more then just your set folder for reloads. The same goes for reload exclude, which will be ignored.
+
+```python
+def main():
+    pass # NOTE: This is originally used as the ROS entry point, but we give the control of the node to NiceGUI.
+
+ui_run.APP_IMPORT_STRING = f'{__name__}:app'
 ```

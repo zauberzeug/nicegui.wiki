@@ -128,13 +128,6 @@ def ros_main() -> None:
 ```
 The ROS2 node itself gets controlled by this function. This is basically the contents of your main() function in a normal ROS2 node.
 
-## Main Function
-```Python
-def main():
-    pass  # This is originally used as the ROS entry point, but we give the control of the node to NiceGUI.
-```
-Usually, this is the entry point of the ROS2 node. ROS still wants to have this as an entry point set in the `setup.py`.
-
 ## Running NiceGUI and Starting the node
 ```Python
 

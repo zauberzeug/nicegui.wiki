@@ -125,7 +125,6 @@ def ros_main() -> None:
         pass
     finally:
         image_receiver.destroy_node()
-        rclpy.shutdown()
 ```
 The ROS2 node itself gets controlled by this function. This is basically the contents of your main() function in a normal ROS2 node.
 

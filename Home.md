@@ -16,7 +16,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [FIEF Web App Demo using NiceGUI](https://github.com/ClaudioBsh/publicdemos/releases): Uses Traefik, FastAPI, FIEF, PostgreSQL, Redis, HTML, NiceGUI, Bash Scripts, Docker-Compose
 - [NiceGUI CRUD-Component](https://pypi.org/project/niceguicrud/): User interface for your python object lists, Create, Update and Delete items, configure automatically from pydantic BaseModel settings
 - [NiceDeck](https://github.com/falkoschindler/nicedeck): Create slideshows in Python using NiceGUI
-- [NiceGUI Template](https://github.com/frycodelab/nicegui-component-based): Makes it easy for beginners/or advanced developers to start off a modular project structure.
+- [NiceGUI Template](https://github.com/frycodelab/nicegui-component-based): Makes it easy for beginners or advanced developers to start off a modular project structure.
 
 ## Examples
 

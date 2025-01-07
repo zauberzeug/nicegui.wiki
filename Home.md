@@ -43,7 +43,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Broh5](https://github.com/nghia-vo/broh5): (Bro)wser-based GUI (H)DF(5) Viewer, implemented with Model-View-Controller pattern and a monolitic version as comparision
 - [Slaanesh](https://github.com/h-quer/Slaanesh): a game tracker, allowing for keeping track of games played as well as maintaining a wishlist and backlog
 - [Monoquant](https://monoquant.com/): A no-code trading strategy editor with backtesting, AI and much more.
-- [Beaver Habits Tracker](https://github.com/daya0576/beaverhabits): A self hosted habit tracking app.
+- [Beaver Habits Tracker](https://github.com/daya0576/beaverhabits): A self-hosted habit tracking app without "Goals".
 - [Sonos Moments](https://github.com/falkoschindler/sonos_moments): A simple web app to control Sonos speakers.
 
 # Tutorials

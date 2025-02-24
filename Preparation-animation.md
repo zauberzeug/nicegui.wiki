@@ -1,1 +1,0 @@
-How to display animation before obtaining backend data on a page, and then display page content after obtaining it

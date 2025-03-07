@@ -225,3 +225,7 @@ Thanks to the [auto-index page](https://nicegui.io/documentation/section_pages_r
 ## Why am I seeing ERROR 10048?
 
 It might be that you are using Python's `multiprocessing` module in a `pyinstaller --onefile ...` compiled executable in Windows.  [This link](https://github.com/pyinstaller/pyinstaller/wiki/Recipe-Multiprocessing) explains the details, but if you use `multiprocessing.freeze_support()` at the top of your main guard, things should work as you'd expect them to.
+
+## Why am I not receiving events using element.on?
+
+NiceGUI's Websocket connection has a limit of `1,000,000 bytes` per message. If an element emits an event that is larger than that the server will not receive it. This limit is more than enough for most elements but can be hit for example by leaflet maps with 1,000s of marker points.

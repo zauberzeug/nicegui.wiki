@@ -28,6 +28,8 @@ When creating an MRE, make sure to remove any code that is not directly related 
 Write your question/suggestion/info in your main language and translate it with an online tool like Google Translate, ChatGPT or similar.
 The output is often surprisingly good.
 
+_Include the original text or keep it somewhere retrievable if anyone asks for it, as is useful if there are native language speakers speaking the same language as yours, and could use some extra context and decode language nuances._ 
+
 # Coding
 
 ## How to not get the "reconnect popup" or avoid laggy interaction?

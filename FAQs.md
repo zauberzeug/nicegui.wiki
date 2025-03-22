@@ -39,17 +39,17 @@ See the question about long running functions below.
 ## Why is my long running function blocking UI updates?
 
 NiceGUI (and the underlying FastAPI) are async frameworks.
-That means, no io-bound or cpu-bound tasks should be directly executed on the main thread but rather be "awaited".
+That means, no IO-bound or CPU-bound tasks should be directly executed on the main thread but rather be "awaited".
 Otherwise they block execution on the main loop. See https://fastapi.tiangolo.com/async/ for a good in-depth explanation. 
-There are great libraries like aiofiles (for writing files async) and httpx (for async requests) or NiceGUIs generic [`run.io_bound`](https://nicegui.io/documentation/section_action_events#running_i_o-bound_tasks) to do io-bound work (eg. if waiting for data).
-Cpu-bound tasks need to be run in another process which can be achieved with NiceGUI's [`run.cpu_bound`](https://nicegui.io/documentation/section_action_events#running_cpu-bound_tasks) (eg. if having something compute-heavy).
+There are great libraries like aiofiles (for writing files async) and httpx (for async requests) or NiceGUIs generic [`run.io_bound`](https://nicegui.io/documentation/section_action_events#running_i_o-bound_tasks) to do IO-bound work (eg. if waiting for data).
+CPU-bound tasks need to be run in another process which can be achieved with NiceGUI's [`run.cpu_bound`](https://nicegui.io/documentation/section_action_events#running_cpu-bound_tasks) (eg. if having something compute-heavy).
 See our examples [ffmepg](https://github.com/zauberzeug/nicegui/blob/main/examples/ffmpeg_extract_images/main.py), [opencv webcam](https://github.com/zauberzeug/nicegui/blob/main/examples/opencv_webcam/main.py), [search-as-you-type](https://github.com/zauberzeug/nicegui/blob/6950a664f09889bb47fbe29ebe96690cbed89be1/examples/search_as_you_type/main.py), [progress](https://github.com/zauberzeug/nicegui/blob/main/examples/progress/main.py) and the [script executor](https://github.com/zauberzeug/nicegui/blob/main/examples/script_executor/main.py) which could be helpful.
 
 Keep in mind that the `run.cpu_bound` tasks should not access class properties. As explained in [discussion #2221](https://github.com/zauberzeug/nicegui/discussions/2221#discussioncomment-7920864), `run.cpu_bound` needs to execute the function in a separate process. For this it needs to transfer the whole state of the passed function to the process (which is done with pickle).
 It is encouraged to create static methods (or free functions) which get all the data as simple parameters (eg. no class/ui logic) and return the result (instead of writing it in class properties or global variables).
 
 If a page builder decorated with `@ui.page` is not marked as `async`, FastAPI will [run it in a background thread](https://fastapi.tiangolo.com/async/#path-operation-functions:~:text=When%20you%20declare,block%20the%20server).
-That means you can very-well use io-blocking code like file reading, database access or requests in these functions without pausing the main thread. Just be aware that a later refactoring to make the page builder async will break your code.
+That means you can very-well use IO-blocking code like file reading, database access or requests in these functions without pausing the main thread. Just be aware that a later refactoring to make the page builder async will break your code.
 Thats why we advise against relying on this pattern as much as possible.
 
 To see warnings about any code which blocks the main thread for more than 50 ms you can use the following code snippet:
@@ -67,11 +67,20 @@ Do not use this in production because it will significantly slow down execution.
 
 ## What can I do to improve performance?
 
-1. All your [CPU bound tasks](https://nicegui.io/documentation/section_action_events#running_cpu-bound_tasks) (e.g. computing 1000 digits of Pi) and [IO bound tasks](https://nicegui.io/documentation/section_action_events#running_i_o-bound_tasks) (e.g. making a web request, reading a file, ...) should be `async`. Otherwise they will block the execution for everyone (see above).
-2. Check if the number of NiceGUI elements being served is as minimal as possible, employ techniques such as [server-side pagination](https://github.com/zauberzeug/nicegui/discussions/2351), or potential exotic techniques if need be such as [grouping things into advanced custom elements](https://github.com/zauberzeug/nicegui/discussions/4434#discussioncomment-12450524)
-3. Make sure step (1) and (2) are implemented throughout your codebase. Only proceed with (3) if there are other reasons which requires to much compute for one CPU. Maybe you have no choice but to display 10000 elements in high frequency or you need to handle a huge amount of page visits per second. In such cases you'll need a load balancer with sticky session management like [Traefik](https://doc.traefik.io/traefik/getting-started/install-traefik/), [Nginx](https://nginx.org/), [HAProxy](https://www.haproxy.org/), [proxy.py](https://github.com/abhinavsingh/proxy.py) or similar. NiceGUI requires that a browser "sticks" to the server instance which initially served the content. This can not be done with Uvicorn workers (see [discussion #1539](https://github.com/zauberzeug/nicegui/discussions/1539)). When using a load balancer you should keep in mind:
-   - do not use global state (because each instance will have a it's own)
-   - only `app.storage.browser` works as it is; for all other storage types you'll need [to activate Redis storage](https://nicegui.io/documentation/storage#redis_storage) or create your own database
+1. All your [CPU-bound tasks](https://nicegui.io/documentation/section_action_events#running_cpu-bound_tasks) (e.g. computing 1000 digits of Pi) and [IO-bound tasks](https://nicegui.io/documentation/section_action_events#running_i_o-bound_tasks) (e.g. making a web request, reading a file, ...) should be `async`.
+Otherwise they will block the execution for everyone (see above).
+
+2. Check if the number of NiceGUI elements being served is as minimal as possible, employ techniques such as [server-side pagination](https://github.com/zauberzeug/nicegui/discussions/2351), or potential exotic techniques if need be such as [grouping things into advanced custom elements](https://github.com/zauberzeug/nicegui/discussions/4434#discussioncomment-12450524).
+
+3. Make sure steps (1) and (2) are implemented throughout your codebase.
+Only proceed with (3) if there are other reasons which require too much compute for one CPU.
+Maybe you have no choice but to display 10,000 elements in high frequency or you need to handle a huge amount of page visits per second.
+In such cases you need a load balancer with sticky session management like [Traefik](https://doc.traefik.io/traefik/getting-started/install-traefik/), [NGINX](https://nginx.org/), [HAProxy](https://www.haproxy.org/), [proxy.py](https://github.com/abhinavsingh/proxy.py) or similar.
+NiceGUI requires that a browser "sticks" to the server instance which initially served the content.
+This can not be done with Uvicorn workers (see [discussion #1539](https://github.com/zauberzeug/nicegui/discussions/1539)).
+When using a load balancer, you should keep in mind:
+   - Do not use global state (because each instance will have a its own).
+   - Only `app.storage.browser` works as it is; for all other storage types you'll need [to activate Redis storage](https://nicegui.io/documentation/storage#redis_storage) or create your own database.
    
    See [our Redis example](https://nicegui.io/documentation/storage#redis_storage) on how to setup a Traefik load balancer with sticky sessions and sync state via `app.storage`.
 

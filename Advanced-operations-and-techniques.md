@@ -217,6 +217,37 @@ Tested on: N/A. Reported to be working.
 
 Integration into NiceGUI was not discussed explicitly, but one of the issue was that browsers don't provide a reliable native event that notifies when a user-initiated download has completed to disk, owing to security and privacy considerations. 
 
+### Get back data coordinate from clicking `ui.matplotlib` 
+
+Not exactly rocket science. Check out how it is done by [broh5](https://github.com/algotom/broh5), which is a "(Bro)wser-based GUI (H)DF(5) Viewer in Python". https://github.com/algotom/broh5/blob/f7dfe6e72859e40c2ec529eb1dd5ab0d62641c12/broh5/lib/interactions.py#L114-L128
+
+(Code will need some rework in order to be used outside of a class)
+
+```py
+    def __get_xy(self, x, y, ax):
+        try:
+            xn, yn = ax.transData.inverted().transform((x, y))
+            return xn, yn
+        except Exception as e:
+            return None, None
+
+
+    def mouse_handler(self, e: events.MouseEventArguments):
+        """
+        Show the zoomed area around the mouse-clicked location or the
+        intensity profile across the clicked location.
+        """
+        if self.image is not None and (
+                self.enable_profile.value or self.enable_zoom.value):
+            x, y = self.__get_xy(e.args['offsetX'], e.args['offsetY'], self.ax)
+```
+
+> The magical line: `xn, yn = ax.transData.inverted().transform((x, y))`
+
+Tested on: Apparently works since it is used by broh5
+
+Native support is not planned due to trivial nature of the operation, as well as unfairness towards matplotlib amongst the many chart types. 
+
 ## Pursuit of performance
 
 ### Apache EChart without render-twice issue

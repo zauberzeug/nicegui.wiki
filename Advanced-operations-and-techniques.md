@@ -103,7 +103,37 @@ with MyItem('Jane', 'face'):
 
 Tested on: N/A. Reported to be working. 
 
-Inclusion into NiceGUI was not discussed for neither of these 3 methods. 
+#### Method 4: Return object with several opportunities to `with` into
+
+https://github.com/zauberzeug/nicegui/discussions/4590#discussioncomment-12756679
+
+```py
+class Slot(ui.element):
+    ...
+
+class MyItem(ui.row):
+    def __init__(self, text: str, icon: str) -> None:
+        super().__init__(align_items='center')
+        with self.classes('border p-4 w-80'):
+            ui.icon(icon)
+            self.slot_a = Slot()
+            self.slot_b = Slot()
+            ui.label(text)
+
+MyItem('Paul', 'face')
+MyItem('John', 'face')
+item = MyItem('Jane', 'face')
+with item.slot_a:
+    ui.button('Call').props('flat')
+with item.slot_b:
+    ui.button('Text').props('flat')
+```
+
+> Similar to method 1, but enables essentially returning more than 1 element for which you can `with` into. 
+
+Tested on: N/A. Reported to be working. 
+
+Inclusion into NiceGUI was not discussed for neither of these 4 methods. 
 
 ### Force a smaller-than-dense height for Quasar components
 

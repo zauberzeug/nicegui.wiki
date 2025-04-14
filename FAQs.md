@@ -269,10 +269,14 @@ NiceGUI's Websocket connection has a limit of `1,000,000 bytes` per message.
 If an element emits an event that is larger than that, the server will not receive it.
 This limit is more than enough for most elements but can be hit for example by Leaflet maps with 1,000s of marker points.
 
-## `UserWarning: Bad certificate in Windows certificate store`
+## UserWarning: Bad certificate in Windows certificate store
 
-Your Windows certificate store have corrupted certificates which `ssl.py` cannot make sense of. Despite no HTTPS used, a warning is still thrown. 
+Your Windows certificate store has corrupted certificates which `ssl.py` cannot make sense of.
+Despite no HTTPS used, a warning is still thrown.
 
-Root-cause fix by removing the offending certificate: https://gist.github.com/evnchn/b2ea50e5d4174af290a343a2f0cb51f2 (taken from https://github.com/zauberzeug/nicegui/issues/4509#issuecomment-2741554729) 
+Root-cause fix by removing the offending certificate:
+https://gist.github.com/evnchn/b2ea50e5d4174af290a343a2f0cb51f2
+(taken from https://github.com/zauberzeug/nicegui/issues/4509#issuecomment-2741554729) 
 
-*Check for revisions to the code before running it. As of writing, there is no malware in either copies of the code.*
+Check for revisions to the code before running it.
+As of writing, there is no malware in either copies of the code.

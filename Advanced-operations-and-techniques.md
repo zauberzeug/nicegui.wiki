@@ -15,6 +15,37 @@ All entries should have:
 
 ## Styling and layout
 
+
+### Styling elements inside markdown
+
+https://github.com/zauberzeug/nicegui/issues/4403
+
+```py
+from nicegui import ui
+
+ui.add_css('''
+    .nicegui-markdown a {
+        color: green;
+        text-decoration: none;
+    }
+    .nicegui-markdown a:hover {
+        text-decoration: underline;
+    }
+''')
+
+ui.markdown('''
+    This is a [link](https://example.com).
+''')
+
+ui.run(port=8040)
+```
+
+> Use `.nicegui-markdown a` to target links inside the NiceGUI markdown element. 
+
+Reported to be working. 
+
+Integration into the library was not discussed, but generally CSS hacks are not integrated. 
+
 ### Custom component supporting `with` to put elements inside
 
 https://github.com/zauberzeug/nicegui/discussions/4519

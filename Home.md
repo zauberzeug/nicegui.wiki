@@ -70,8 +70,9 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 # ChatGPT and other LLMs
 
 As discussed in [#1371](/zauberzeug/nicegui/discussions/1371) NiceGUI is not (yet) well known by ChatGPT and other LLMs.
-This is unfortunate because it often starts hallucinating instead of admitting it's ignorance.
+This is unfortunate because it often starts hallucinating instead of admitting its ignorance.
 We can simply use [this prompt text](Chat-GPT-4-Prompt) which can be copy-and-pasted into ChatGPT at the start of a conversation.
-This will provide ChatGPT with the basic concepts of NiceGUI. If you really want the LLM to understand NiceGUI we provide the full documentation in json format at https://nicegui.io/static/sitewide_index.json.
+This will provide ChatGPT with the basic concepts of NiceGUI.
+If you really want the LLM to understand NiceGUI, we provide the full documentation in JSON format at https://nicegui.io/static/sitewide_index.json.
 
 You can also use a [short text](ChatGPT-Custom-Instructions) as part of your [custom instructions](https://openai.com/blog/custom-instructions-for-chatgpt).

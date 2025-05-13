@@ -67,11 +67,11 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [NiceGUI: How to create stunning web interfaces in Python with minimal code](https://python.plainenglish.io/nicegui-how-to-create-stunning-web-interfaces-in-python-with-minimal-code-7d33fdac998e)
 - [Tutorial on deployment at Hetzner Online GmbH](https://github.com/hetzneronline/community-content/blob/master/tutorials/deploy-nicegui/01.en.md)
 
-# ChatGPT
+# ChatGPT and other LLMs
 
-As discussed in [#1371](/zauberzeug/nicegui/discussions/1371) NiceGUI is not (yet) known by ChatGPT.
+As discussed in [#1371](/zauberzeug/nicegui/discussions/1371) NiceGUI is not (yet) well known by ChatGPT and other LLMs.
 This is unfortunate because it often starts hallucinating instead of admitting it's ignorance.
-While it would be great to have a ChatGPT plugin which provides NiceGUI knowledge through a database, we can simply use [this prompt text](Chat-GPT-4-Prompt) which can be copy-and-pasted into ChatGPT at the start of a conversation.
-This will provide ChatGPT with the basic concepts of NiceGUI.
+We can simply use [this prompt text](Chat-GPT-4-Prompt) which can be copy-and-pasted into ChatGPT at the start of a conversation.
+This will provide ChatGPT with the basic concepts of NiceGUI. If you really want the LLM to understand NiceGUI we provide the full documentation in json format at https://nicegui.io/static/sitewide_index.json.
 
 You can also use a [short text](ChatGPT-Custom-Instructions) as part of your [custom instructions](https://openai.com/blog/custom-instructions-for-chatgpt).

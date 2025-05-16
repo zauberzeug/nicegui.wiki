@@ -244,6 +244,17 @@ Tested on: N/A. Reported to be working.
 
 Native support is on discussion, but the issue was "not knowing where to place it", with `ui.notification_action` being a candidate, only that it was misleading as it was not a UI element.
 
+#### Why it works
+
+Colon `:` prefix indicates it is a dynamic attribute
+
+As mentioned in https://github.com/zauberzeug/nicegui/discussions/798#discussioncomment-13162921, https://github.com/zauberzeug/nicegui/blob/main/nicegui/static/utils/dynamic_properties.js is responsible for the handling of dynamic attributes for some elements like highchart as seen in https://github.com/zauberzeug/nicegui-highcharts/blob/main/nicegui_highcharts/highchart.js#L53C9-L53C33
+
+Other elements which use it: 
+
+<img width="250" alt="{9D05E1F2-9B9E-4CC4-8D52-57EA56F05E6B}" src="https://github.com/user-attachments/assets/31118adb-0b85-4754-abf7-e42b476f9e9c" />
+
+
 ### Trigger an event when `ui.download` completed
 
 https://github.com/zauberzeug/nicegui/discussions/4516

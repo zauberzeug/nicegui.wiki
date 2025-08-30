@@ -45,6 +45,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Monoquant](https://monoquant.com/): A no-code trading strategy editor with backtesting, AI and much more.
 - [Beaver Habits Tracker](https://github.com/daya0576/beaverhabits): A self-hosted habit tracking app without "Goals".
 - [Sonos Moments](https://github.com/falkoschindler/sonos_moments): A simple web app to control Sonos speakers.
+- [Night Watcher](https://github.com/daya0576/nightwatcher): A Simple IP Camera Viewer with Custom Detection
 
 # Tutorials
 

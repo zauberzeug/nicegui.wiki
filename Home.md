@@ -17,7 +17,6 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [NiceGUI CRUD-Component](https://pypi.org/project/niceguicrud/): User interface for your python object lists, Create, Update and Delete items, configure automatically from pydantic BaseModel settings
 - [NiceDeck](https://github.com/falkoschindler/nicedeck): Create slideshows in Python using NiceGUI
 - [NiceGUI Template](https://github.com/frycodelab/nicegui-component-based): Makes it easy for beginners or advanced developers to start off a modular project structure.
-- [Reemote](https://reemote.org): Reemote is a Python API for task automation, configuration management and application deployment.  You can use the Reemote GUI to install and configure software on multiple servers.
 
 ## Examples
 
@@ -47,6 +46,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Beaver Habits Tracker](https://github.com/daya0576/beaverhabits): A self-hosted habit tracking app without "Goals".
 - [Sonos Moments](https://github.com/falkoschindler/sonos_moments): A simple web app to control Sonos speakers.
 - [Night Watcher](https://github.com/daya0576/nightwatcher): A Simple IP Camera Viewer with Custom Detection
+- [Reemote](https://reemote.org): Reemote is a Python API for task automation, configuration management and application deployment.  You can use the Reemote GUI to install and configure software on multiple servers.
 
 # Tutorials
 

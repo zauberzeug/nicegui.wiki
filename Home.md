@@ -62,6 +62,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Deploy in Google Cloud Run](Cloud-Run-Deployment): Install your web app on a server hosted by Google.
 - [ROS2 turtlesim joystick](ROS2-turtlesim-joystick): How ROS2 works with NiceGUI for the turtlesim tutorial.
 - [ROS2 image receiver](ROS2-image-display): How ROS2 works with NiceGUI based on the ROS2 image display example.
+- [NiceGUI Simplified-Chinese Documentation](https://nicegui.cn): A unofficial Chinese Documentation about NiceGUI.
 
 ## Postings
 

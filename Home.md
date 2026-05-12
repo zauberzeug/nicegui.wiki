@@ -71,12 +71,8 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [NiceGUI: How to create stunning web interfaces in Python with minimal code](https://python.plainenglish.io/nicegui-how-to-create-stunning-web-interfaces-in-python-with-minimal-code-7d33fdac998e)
 - [Tutorial on deployment at Hetzner Online GmbH](https://github.com/hetzneronline/community-content/blob/master/tutorials/deploy-nicegui/01.en.md)
 
-# ChatGPT and other LLMs
+## AI assistants and LLMs
 
-As discussed in [#1371](/zauberzeug/nicegui/discussions/1371) NiceGUI is not (yet) well known by ChatGPT and other LLMs.
-This is unfortunate because it often starts hallucinating instead of admitting its ignorance.
-We can simply use [this prompt text](Chat-GPT-4-Prompt) which can be copy-and-pasted into ChatGPT at the start of a conversation.
-This will provide ChatGPT with the basic concepts of NiceGUI.
-If you really want the LLM to understand NiceGUI, we provide the full documentation in JSON format at https://nicegui.io/static/sitewide_index.json.
+When building NiceGUI projects with AI assistants (Claude, Copilot, Cursor, ChatGPT, …), point them at the bundled reference [`nicegui/llms.md`](https://github.com/zauberzeug/nicegui/blob/main/nicegui/llms.md). It ships with `pip install nicegui`, so the copy bundled with the user's installed version matches the API they actually have. You can also fetch the current `main` version from <https://nicegui.io/llms.txt>.
 
-You can also use a [short text](ChatGPT-Custom-Instructions) as part of your [custom instructions](https://openai.com/blog/custom-instructions-for-chatgpt).
+Every page on <https://nicegui.io> additionally returns Markdown when requested with `Accept: text/markdown`, so agents can read the full documentation without parsing HTML.

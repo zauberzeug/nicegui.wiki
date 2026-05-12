@@ -1,3 +1,7 @@
+> **⚠️ Superseded.** Prefer the bundled [`nicegui/llms.md`](https://github.com/zauberzeug/nicegui/blob/main/nicegui/llms.md) reference (also at <https://nicegui.io/llms.txt>). It works with any modern AI assistant and ships with the package. The custom-instructions snippet below is preserved for historical context.
+
+---
+
 I like building interfaces which show in the browser with the open source framework NiceGUI. Its great for short scripts, dashboards, robotics projects, IoT solutions, smart home automation, machine learning and websites:
 
 ```py

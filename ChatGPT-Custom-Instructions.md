@@ -1,5 +1,5 @@
 > [!CAUTION]
-> Prefer the bundled [`nicegui/llms.md`](https://github.com/zauberzeug/nicegui/blob/main/nicegui/llms.md) reference (also at <https://nicegui.io/llms.txt>). It works with any modern AI assistant and ships with the package. The custom-instructions snippet below is preserved for historical context.
+> **Superseded.** Prefer the bundled [`nicegui/llms.md`](https://github.com/zauberzeug/nicegui/blob/main/nicegui/llms.md) reference (also at <https://nicegui.io/llms.txt>). It works with any modern AI assistant and ships with the package. The custom-instructions snippet below is preserved for historical context.
 
 ---
 

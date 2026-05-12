@@ -1,4 +1,5 @@
-> **⚠️ Superseded.** Prefer the bundled [`nicegui/llms.md`](https://github.com/zauberzeug/nicegui/blob/main/nicegui/llms.md) reference (also at <https://nicegui.io/llms.txt>). It is more concise, kept in sync with the codebase, and works with any modern AI assistant — not just ChatGPT-4. The prompt below is preserved for historical context.
+> [!CAUTION]
+> **Superseded.** Prefer the bundled [`nicegui/llms.md`](https://github.com/zauberzeug/nicegui/blob/main/nicegui/llms.md) reference (also at <https://nicegui.io/llms.txt>). It is more concise, kept in sync with the codebase, and works with any modern AI assistant — not just ChatGPT-4. The prompt below is preserved for historical context.
 
 ---
 

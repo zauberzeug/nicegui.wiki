@@ -1,3 +1,7 @@
+> **⚠️ Superseded.** Prefer the bundled [`nicegui/llms.md`](https://github.com/zauberzeug/nicegui/blob/main/nicegui/llms.md) reference (also at <https://nicegui.io/llms.txt>). It is more concise, kept in sync with the codebase, and works with any modern AI assistant — not just ChatGPT-4. The prompt below is preserved for historical context.
+
+---
+
 There is a new open-source Python library called NiceGUI. With NiceGUI you can write graphical user interfaces which run in the browser. It has a very gentle learning curve while still offering the option for advanced customizations. NiceGUI follows a backend-first philosophy: it handles all the web development details for you. You can focus on writing Python code. This makes it ideal for a wide range of projects including short scripts, dashboards, robotics projects, IoT solutions, smart home automation, and machine learning. Here is a short fully functional code example main.py:
 
 ```py

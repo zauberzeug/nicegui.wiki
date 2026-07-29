@@ -48,6 +48,7 @@ Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of 
 - [Sonos Moments](https://github.com/falkoschindler/sonos_moments): A simple web app to control Sonos speakers.
 - [Night Watcher](https://github.com/daya0576/nightwatcher): A Simple IP Camera Viewer with Custom Detection
 - [Reemote](https://reemote.org): Reemote is a Python API for task automation, configuration management and application deployment.  You can use the Reemote GUI to install and configure software on multiple servers.
+- [PaperlessBrain](https://github.com/Vailsen/paperless-brain): AI layer for a Paperless-ngx document archive — chat with your documents, vision-LLM page reading, installable PWA
 
 # Tutorials
 

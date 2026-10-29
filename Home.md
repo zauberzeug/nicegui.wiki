@@ -3,6 +3,16 @@
 This is our place to host additional content which can be easily edited by the community.
 Check out the [FAQs](wiki/FAQs) and our official documentation with hundreds of live examples at https://nicegui.io.
 
+# Installation
+Click the download button for your operating system:
+
+<p float="left">
+  <a href="https://github.com/easydiffusion/easydiffusion/releases/latest/download/Easy-Diffusion-Linux.zip"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-linux.png" width="200" /></a>
+  <a href="https://github.com/easydiffusion/easydiffusion/releases/latest/download/Easy-Diffusion-Mac.zip"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-mac.png" width="200" /></a>
+  <a href="https://github.com/easydiffusion/easydiffusion/releases/latest/download/Easy-Diffusion-Windows.exe"><img src="https://github.com/easydiffusion/easydiffusion/raw/main/media/download-win.png" width="200" /></a>
+</p>
+
+
 # Community Projects
 
 ## Extensions and Libraries
